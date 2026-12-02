@@ -1,76 +1,66 @@
 {
-  "last_updated": "2026-11-30T19:14:28.004250",
+  "last_updated": "2026-12-02T02:31:06.673003",
   "total_items": 400,
   "items": [
+    {
+      "title": "Spider-Man: Brand New Day",
+      "type": "movie",
+      "average_rating": 8.448
+    },
+    {
+      "title": "The Odyssey",
+      "type": "movie",
+      "average_rating": 8.0
+    },
+    {
+      "title": "Street Fighter",
+      "type": "movie",
+      "average_rating": 6.4
+    },
     {
       "title": "Iron Man",
       "type": "movie",
       "average_rating": 7.668
     },
     {
-      "title": "The Odyssey",
-      "type": "movie",
-      "average_rating": 8.035
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "type": "movie",
-      "average_rating": 8.5
-    },
-    {
       "title": "Heart of the Beast",
       "type": "movie",
-      "average_rating": 7.936
-    },
-    {
-      "title": "Resident Evil",
-      "type": "movie",
-      "average_rating": 7.524
-    },
-    {
-      "title": "Other Mommy",
-      "type": "movie",
-      "average_rating": 6.6
-    },
-    {
-      "title": "Hope",
-      "type": "movie",
-      "average_rating": 6.9
+      "average_rating": 7.94
     },
     {
       "title": "You Can See Everything",
       "type": "movie",
-      "average_rating": 8.45
+      "average_rating": 8.417
     },
     {
-      "title": "The Hunger Games: Catching Fire",
+      "title": "Resident Evil",
       "type": "movie",
-      "average_rating": 7.427
+      "average_rating": 7.526
+    },
+    {
+      "title": "Hope",
+      "type": "movie",
+      "average_rating": 6.905
+    },
+    {
+      "title": "Other Mommy",
+      "type": "movie",
+      "average_rating": 6.582
     },
     {
       "title": "Home Alone",
       "type": "movie",
-      "average_rating": 7.474
+      "average_rating": 7.5
     },
     {
-      "title": "The Hunger Games",
+      "title": "The Hunger Games: Catching Fire",
       "type": "movie",
-      "average_rating": 7.228
+      "average_rating": 7.428
     },
     {
       "title": "Obsession",
       "type": "movie",
-      "average_rating": 8.156
-    },
-    {
-      "title": "The Hunger Games: Mockingjay - Part 1",
-      "type": "movie",
-      "average_rating": 6.8
-    },
-    {
-      "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-      "type": "movie",
-      "average_rating": 6.9
+      "average_rating": 8.155
     },
     {
       "title": "Project Hail Mary",
@@ -78,9 +68,9 @@
       "average_rating": 8.6
     },
     {
-      "title": "Fall 2: Deadpoint",
+      "title": "Dune: Part Two",
       "type": "movie",
-      "average_rating": 7.221
+      "average_rating": 8.1
     },
     {
       "title": "Interstellar",
@@ -88,49 +78,39 @@
       "average_rating": 8.494
     },
     {
-      "title": "Dune: Part Two",
+      "title": "The Hunger Games: Mockingjay - Part 1",
       "type": "movie",
-      "average_rating": 8.1
+      "average_rating": 6.816
     },
     {
-      "title": "Mutiny",
+      "title": "The Hunger Games",
       "type": "movie",
-      "average_rating": 7.578
+      "average_rating": 7.228
     },
     {
-      "title": "Toy Story 5",
+      "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
       "type": "movie",
-      "average_rating": 8.234
-    },
-    {
-      "title": "Avengers: Endgame",
-      "type": "movie",
-      "average_rating": 8.247
+      "average_rating": 6.9
     },
     {
       "title": "The Shawshank Redemption",
       "type": "movie",
-      "average_rating": 8.736
+      "average_rating": 8.735
+    },
+    {
+      "title": "Mutiny",
+      "type": "movie",
+      "average_rating": 7.569
+    },
+    {
+      "title": "Fall 2: Deadpoint",
+      "type": "movie",
+      "average_rating": 7.21
     },
     {
       "title": "Dune",
       "type": "movie",
-      "average_rating": 7.8
-    },
-    {
-      "title": "Avengers: Infinity War",
-      "type": "movie",
-      "average_rating": 8.247
-    },
-    {
-      "title": "Inception",
-      "type": "movie",
-      "average_rating": 8.373
-    },
-    {
-      "title": "Buddy",
-      "type": "movie",
-      "average_rating": 6.7
+      "average_rating": 7.787
     },
     {
       "title": "The Dark Knight",
@@ -138,39 +118,24 @@
       "average_rating": 8.541
     },
     {
-      "title": "The End of Oak Street",
+      "title": "Inception",
       "type": "movie",
-      "average_rating": 6.977
+      "average_rating": 8.372
     },
     {
-      "title": "The Avengers",
+      "title": "Toy Story 5",
       "type": "movie",
-      "average_rating": 8.087
+      "average_rating": 8.229
     },
     {
-      "title": "Harry Potter and the Philosopher's Stone",
+      "title": "Avengers: Endgame",
       "type": "movie",
-      "average_rating": 7.9
+      "average_rating": 8.247
     },
     {
-      "title": "Insidious: Out of the Further",
+      "title": "Avengers: Infinity War",
       "type": "movie",
-      "average_rating": 7.639
-    },
-    {
-      "title": "The Hunger Games: Mockingjay - Part 2",
-      "type": "movie",
-      "average_rating": 6.9
-    },
-    {
-      "title": "The Fantastic 4: First Steps",
-      "type": "movie",
-      "average_rating": 6.9
-    },
-    {
-      "title": "Titanic",
-      "type": "movie",
-      "average_rating": 7.9
+      "average_rating": 8.247
     },
     {
       "title": "Spirited Away",
@@ -178,14 +143,39 @@
       "average_rating": 8.537
     },
     {
+      "title": "Parasite",
+      "type": "movie",
+      "average_rating": 8.488
+    },
+    {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "type": "movie",
+      "average_rating": 7.904
+    },
+    {
+      "title": "Titanic",
+      "type": "movie",
+      "average_rating": 7.899
+    },
+    {
+      "title": "The Avengers",
+      "type": "movie",
+      "average_rating": 8.087
+    },
+    {
       "title": "Spider-Man: No Way Home",
       "type": "movie",
       "average_rating": 7.945
     },
     {
-      "title": "Verity",
+      "title": "The End of Oak Street",
       "type": "movie",
-      "average_rating": 6.972
+      "average_rating": 6.973
+    },
+    {
+      "title": "Buddy",
+      "type": "movie",
+      "average_rating": 6.692
     },
     {
       "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -193,34 +183,9 @@
       "average_rating": 8.453
     },
     {
-      "title": "The Dog Stars",
+      "title": "The Fantastic 4: First Steps",
       "type": "movie",
-      "average_rating": 7.2
-    },
-    {
-      "title": "Parasite",
-      "type": "movie",
-      "average_rating": 8.489
-    },
-    {
-      "title": "The Shadow's Edge",
-      "type": "movie",
-      "average_rating": 8.362
-    },
-    {
-      "title": "Se7en",
-      "type": "movie",
-      "average_rating": 8.383
-    },
-    {
-      "title": "The Matrix",
-      "type": "movie",
-      "average_rating": 8.265
-    },
-    {
-      "title": "Coyote vs. Acme",
-      "type": "movie",
-      "average_rating": 8.163
+      "average_rating": 6.922
     },
     {
       "title": "Blade Runner 2049",
@@ -228,14 +193,39 @@
       "average_rating": 7.616
     },
     {
-      "title": "Deadpool & Wolverine",
+      "title": "Se7en",
       "type": "movie",
-      "average_rating": 7.585
+      "average_rating": 8.4
+    },
+    {
+      "title": "The Matrix",
+      "type": "movie",
+      "average_rating": 8.3
+    },
+    {
+      "title": "The Shadow's Edge",
+      "type": "movie",
+      "average_rating": 8.4
+    },
+    {
+      "title": "Insidious: Out of the Further",
+      "type": "movie",
+      "average_rating": 7.635
     },
     {
       "title": "Fight Club",
       "type": "movie",
-      "average_rating": 8.437
+      "average_rating": 8.4
+    },
+    {
+      "title": "Coyote vs. Acme",
+      "type": "movie",
+      "average_rating": 8.16
+    },
+    {
+      "title": "Deadpool & Wolverine",
+      "type": "movie",
+      "average_rating": 7.6
     },
     {
       "title": "Avatar Aang: The Last Airbender",
@@ -245,37 +235,7 @@
     {
       "title": "Oppenheimer",
       "type": "movie",
-      "average_rating": 8.022
-    },
-    {
-      "title": "Avatar: Fire and Ash",
-      "type": "movie",
-      "average_rating": 7.638
-    },
-    {
-      "title": "Coraline",
-      "type": "movie",
-      "average_rating": 7.951
-    },
-    {
-      "title": "Backrooms",
-      "type": "movie",
-      "average_rating": 6.978
-    },
-    {
-      "title": "Disclosure Day",
-      "type": "movie",
-      "average_rating": 7.398
-    },
-    {
-      "title": "Forgotten Island",
-      "type": "movie",
-      "average_rating": 8.036
-    },
-    {
-      "title": "Thunderbolts*",
-      "type": "movie",
-      "average_rating": 7.292
+      "average_rating": 8.021
     },
     {
       "title": "The Batman",
@@ -283,14 +243,24 @@
       "average_rating": 7.7
     },
     {
-      "title": "How the Grinch Stole Christmas",
+      "title": "Verity",
       "type": "movie",
-      "average_rating": 6.782
+      "average_rating": 7.0
     },
     {
-      "title": "Whiplash",
+      "title": "The Dog Stars",
       "type": "movie",
-      "average_rating": 8.375
+      "average_rating": 7.166
+    },
+    {
+      "title": "Pulp Fiction",
+      "type": "movie",
+      "average_rating": 8.479
+    },
+    {
+      "title": "Disclosure Day",
+      "type": "movie",
+      "average_rating": 7.399
     },
     {
       "title": "The Lord of the Rings: The Return of the King",
@@ -298,34 +268,44 @@
       "average_rating": 8.509
     },
     {
-      "title": "Pulp Fiction",
+      "title": "Avatar: Fire and Ash",
       "type": "movie",
-      "average_rating": 8.48
+      "average_rating": 7.637
     },
     {
-      "title": "Godzilla Minus One",
+      "title": "The Hunger Games: Mockingjay - Part 2",
       "type": "movie",
-      "average_rating": 7.634
+      "average_rating": 6.901
     },
     {
-      "title": "Minions & Monsters",
+      "title": "Thunderbolts*",
       "type": "movie",
-      "average_rating": 7.5
+      "average_rating": 7.292
     },
     {
-      "title": "Avengers: Age of Ultron",
+      "title": "Backrooms",
       "type": "movie",
-      "average_rating": 7.278
+      "average_rating": 6.978
     },
     {
-      "title": "Fast X",
+      "title": "Coraline",
       "type": "movie",
-      "average_rating": 6.957
+      "average_rating": 7.952
     },
     {
-      "title": "Moana",
+      "title": "How the Grinch Stole Christmas",
       "type": "movie",
-      "average_rating": 7.409
+      "average_rating": 6.781
+    },
+    {
+      "title": "Forgotten Island",
+      "type": "movie",
+      "average_rating": 8.0
+    },
+    {
+      "title": "Michael",
+      "type": "movie",
+      "average_rating": 8.556
     },
     {
       "title": "Gone Girl",
@@ -333,34 +313,19 @@
       "average_rating": 7.889
     },
     {
-      "title": "Michael",
-      "type": "movie",
-      "average_rating": 8.559
-    },
-    {
-      "title": "Doctor Strange in the Multiverse of Madness",
-      "type": "movie",
-      "average_rating": 7.214
-    },
-    {
       "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
       "type": "movie",
-      "average_rating": 8.8
+      "average_rating": 8.798
     },
     {
-      "title": "Chainsaw Man - The Movie: Reze Arc",
+      "title": "Avengers: Age of Ultron",
       "type": "movie",
-      "average_rating": 8.549
-    },
-    {
-      "title": "Weapons",
-      "type": "movie",
-      "average_rating": 7.251
+      "average_rating": 7.277
     },
     {
       "title": "Zootopia 2",
       "type": "movie",
-      "average_rating": 7.664
+      "average_rating": 7.663
     },
     {
       "title": "Howl's Moving Castle",
@@ -368,34 +333,34 @@
       "average_rating": 8.391
     },
     {
-      "title": "Runner",
+      "title": "Doctor Strange in the Multiverse of Madness",
       "type": "movie",
-      "average_rating": 8.128
+      "average_rating": 7.213
     },
     {
-      "title": "Primetime",
+      "title": "Chainsaw Man - The Movie: Reze Arc",
       "type": "movie",
-      "average_rating": 6.703
-    },
-    {
-      "title": "Spider-Man",
-      "type": "movie",
-      "average_rating": 7.364
+      "average_rating": 8.55
     },
     {
       "title": "Toy Story",
       "type": "movie",
-      "average_rating": 7.99
+      "average_rating": 8.0
     },
     {
-      "title": "The Super Mario Galaxy Movie",
+      "title": "Godzilla Minus One",
       "type": "movie",
-      "average_rating": 8.165
+      "average_rating": 7.634
     },
     {
-      "title": "Harry Potter and the Chamber of Secrets",
+      "title": "Weapons",
       "type": "movie",
-      "average_rating": 7.7
+      "average_rating": 7.2
+    },
+    {
+      "title": "Primetime",
+      "type": "movie",
+      "average_rating": 6.684
     },
     {
       "title": "Avatar",
@@ -403,14 +368,19 @@
       "average_rating": 7.612
     },
     {
-      "title": "Coco",
+      "title": "Sinners",
       "type": "movie",
-      "average_rating": 8.207
+      "average_rating": 7.518
     },
     {
-      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "title": "Whiplash",
       "type": "movie",
-      "average_rating": 7.475
+      "average_rating": 8.375
+    },
+    {
+      "title": "Minions & Monsters",
+      "type": "movie",
+      "average_rating": 7.516
     },
     {
       "title": "Forrest Gump",
@@ -418,34 +388,14 @@
       "average_rating": 8.462
     },
     {
-      "title": "Sinners",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
       "type": "movie",
-      "average_rating": 7.518
+      "average_rating": 7.474
     },
     {
-      "title": "Twilight",
+      "title": "Fast X",
       "type": "movie",
-      "average_rating": 6.27
-    },
-    {
-      "title": "Spider-Man: Across the Spider-Verse",
-      "type": "movie",
-      "average_rating": 8.3
-    },
-    {
-      "title": "Spider-Man: Homecoming",
-      "type": "movie",
-      "average_rating": 7.332
-    },
-    {
-      "title": "The Housemaid",
-      "type": "movie",
-      "average_rating": 7.227
-    },
-    {
-      "title": "Matchbox the Movie",
-      "type": "movie",
-      "average_rating": 7.456
+      "average_rating": 6.956
     },
     {
       "title": "Your Name.",
@@ -453,34 +403,24 @@
       "average_rating": 8.492
     },
     {
-      "title": "Captain America: Civil War",
+      "title": "Harry Potter and the Chamber of Secrets",
       "type": "movie",
-      "average_rating": 7.456
+      "average_rating": 7.709
     },
     {
-      "title": "The Lion King",
+      "title": "The Super Mario Galaxy Movie",
       "type": "movie",
-      "average_rating": 8.25
+      "average_rating": 8.162
     },
     {
-      "title": "The Green Mile",
+      "title": "Spider-Man",
       "type": "movie",
-      "average_rating": 8.504
+      "average_rating": 7.364
     },
     {
-      "title": "The Lord of the Rings: The Two Towers",
+      "title": "Coco",
       "type": "movie",
-      "average_rating": 8.435
-    },
-    {
-      "title": "Terminator 2: Judgment Day",
-      "type": "movie",
-      "average_rating": 8.18
-    },
-    {
-      "title": "Guardians of the Galaxy Vol. 3",
-      "type": "movie",
-      "average_rating": 7.932
+      "average_rating": 8.207
     },
     {
       "title": "Oldboy",
@@ -488,24 +428,49 @@
       "average_rating": 8.232
     },
     {
-      "title": "One Battle After Another",
+      "title": "Twilight",
       "type": "movie",
-      "average_rating": 7.3
+      "average_rating": 6.27
     },
     {
-      "title": "The Wolf of Wall Street",
+      "title": "The Lord of the Rings: The Two Towers",
       "type": "movie",
-      "average_rating": 8.027
+      "average_rating": 8.435
     },
     {
-      "title": "Memento",
+      "title": "Spider-Man: Homecoming",
       "type": "movie",
-      "average_rating": 8.175
+      "average_rating": 7.333
     },
     {
-      "title": "The Grinch",
+      "title": "Captain America: Civil War",
       "type": "movie",
-      "average_rating": 6.866
+      "average_rating": 7.455
+    },
+    {
+      "title": "The Green Mile",
+      "type": "movie",
+      "average_rating": 8.5
+    },
+    {
+      "title": "Runner",
+      "type": "movie",
+      "average_rating": 8.125
+    },
+    {
+      "title": "The Housemaid",
+      "type": "movie",
+      "average_rating": 7.226
+    },
+    {
+      "title": "Terminator 2: Judgment Day",
+      "type": "movie",
+      "average_rating": 8.179
+    },
+    {
+      "title": "Moana",
+      "type": "movie",
+      "average_rating": 7.401
     },
     {
       "title": "X",
@@ -518,19 +483,34 @@
       "average_rating": 7.625
     },
     {
-      "title": "Barbie",
+      "title": "The Lion King",
       "type": "movie",
-      "average_rating": 6.902
+      "average_rating": 8.25
     },
     {
-      "title": "Joker",
+      "title": "Spider-Man: Across the Spider-Verse",
       "type": "movie",
-      "average_rating": 8.112
+      "average_rating": 8.344
     },
     {
-      "title": "F1",
+      "title": "Memento",
       "type": "movie",
-      "average_rating": 7.833
+      "average_rating": 8.175
+    },
+    {
+      "title": "The Grinch",
+      "type": "movie",
+      "average_rating": 6.866
+    },
+    {
+      "title": "Spider-Man: Into the Spider-Verse",
+      "type": "movie",
+      "average_rating": 8.403
+    },
+    {
+      "title": "Superman",
+      "type": "movie",
+      "average_rating": 7.3
     },
     {
       "title": "Shrek",
@@ -538,14 +518,14 @@
       "average_rating": 7.781
     },
     {
-      "title": "Superman",
+      "title": "Guardians of the Galaxy Vol. 3",
       "type": "movie",
-      "average_rating": 7.314
+      "average_rating": 7.931
     },
     {
-      "title": "Spider-Man: Into the Spider-Verse",
+      "title": "One Battle After Another",
       "type": "movie",
-      "average_rating": 8.403
+      "average_rating": 7.336
     },
     {
       "title": "Logan",
@@ -558,49 +538,24 @@
       "average_rating": 7.385
     },
     {
-      "title": "Avatar: The Way of Water",
+      "title": "Princess Mononoke",
       "type": "movie",
-      "average_rating": 7.577
+      "average_rating": 8.3
     },
     {
-      "title": "Finding Nemo",
+      "title": "Barbie",
       "type": "movie",
-      "average_rating": 7.823
+      "average_rating": 6.902
     },
     {
-      "title": "Iron Man 2",
+      "title": "The Wolf of Wall Street",
       "type": "movie",
-      "average_rating": 6.857
+      "average_rating": 8.027
     },
     {
-      "title": "Hoppers",
+      "title": "Joker",
       "type": "movie",
-      "average_rating": 8.1
-    },
-    {
-      "title": "The Conjuring",
-      "type": "movie",
-      "average_rating": 7.5
-    },
-    {
-      "title": "The Martian",
-      "type": "movie",
-      "average_rating": 7.714
-    },
-    {
-      "title": "The Intouchables",
-      "type": "movie",
-      "average_rating": 8.274
-    },
-    {
-      "title": "Inside Out",
-      "type": "movie",
-      "average_rating": 7.906
-    },
-    {
-      "title": "The Super Mario Bros. Movie",
-      "type": "movie",
-      "average_rating": 7.581
+      "average_rating": 8.112
     },
     {
       "title": "Zootopia",
@@ -608,24 +563,24 @@
       "average_rating": 7.765
     },
     {
-      "title": "Swapped",
+      "title": "Matchbox the Movie",
       "type": "movie",
-      "average_rating": 8.82
+      "average_rating": 7.456
     },
     {
-      "title": "Top Gun: Maverick",
+      "title": "F1",
       "type": "movie",
-      "average_rating": 8.154
+      "average_rating": 7.832
     },
     {
-      "title": "Mad Max: Fury Road",
+      "title": "Avatar: The Way of Water",
       "type": "movie",
-      "average_rating": 7.643
+      "average_rating": 7.576
     },
     {
-      "title": "Ratatouille",
+      "title": "The Martian",
       "type": "movie",
-      "average_rating": 7.851
+      "average_rating": 7.713
     },
     {
       "title": "Monsters, Inc.",
@@ -633,19 +588,39 @@
       "average_rating": 7.86
     },
     {
-      "title": "WALL·E",
+      "title": "Inside Out",
       "type": "movie",
-      "average_rating": 8.129
+      "average_rating": 7.906
     },
     {
-      "title": "Princess Mononoke",
+      "title": "Mad Max: Fury Road",
       "type": "movie",
-      "average_rating": 8.322
+      "average_rating": 7.643
     },
     {
-      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "title": "Black Panther: Wakanda Forever",
       "type": "movie",
-      "average_rating": 7.839
+      "average_rating": 6.975
+    },
+    {
+      "title": "The Super Mario Bros. Movie",
+      "type": "movie",
+      "average_rating": 7.581
+    },
+    {
+      "title": "Hoppers",
+      "type": "movie",
+      "average_rating": 8.105
+    },
+    {
+      "title": "Finding Nemo",
+      "type": "movie",
+      "average_rating": 7.823
+    },
+    {
+      "title": "The Intouchables",
+      "type": "movie",
+      "average_rating": 8.274
     },
     {
       "title": "Gladiator",
@@ -653,19 +628,19 @@
       "average_rating": 8.235
     },
     {
-      "title": "Once Upon a Time in... Hollywood",
+      "title": "Top Gun: Maverick",
       "type": "movie",
-      "average_rating": 7.4
+      "average_rating": 8.154
     },
     {
-      "title": "KPop Demon Hunters",
+      "title": "Iron Man 2",
       "type": "movie",
-      "average_rating": 8.0
+      "average_rating": 6.857
     },
     {
-      "title": "Supergirl",
+      "title": "WALL·E",
       "type": "movie",
-      "average_rating": 6.624
+      "average_rating": 8.1
     },
     {
       "title": "A Quiet Place",
@@ -673,14 +648,39 @@
       "average_rating": 7.393
     },
     {
-      "title": "The Mandalorian and Grogu",
+      "title": "Schindler's List",
       "type": "movie",
-      "average_rating": 7.4
+      "average_rating": 8.571
+    },
+    {
+      "title": "Supergirl",
+      "type": "movie",
+      "average_rating": 6.624
     },
     {
       "title": "The Furious",
       "type": "movie",
-      "average_rating": 8.195
+      "average_rating": 8.2
+    },
+    {
+      "title": "Once Upon a Time in... Hollywood",
+      "type": "movie",
+      "average_rating": 7.417
+    },
+    {
+      "title": "Arrival",
+      "type": "movie",
+      "average_rating": 7.638
+    },
+    {
+      "title": "KPop Demon Hunters",
+      "type": "movie",
+      "average_rating": 7.962
+    },
+    {
+      "title": "The Mandalorian and Grogu",
+      "type": "movie",
+      "average_rating": 7.434
     },
     {
       "title": "The Wild Robot",
@@ -688,24 +688,24 @@
       "average_rating": 8.306
     },
     {
-      "title": "Schindler's List",
+      "title": "The Usual Suspects",
       "type": "movie",
-      "average_rating": 8.571
+      "average_rating": 8.162
     },
     {
-      "title": "Big Hero 6",
+      "title": "Swapped",
       "type": "movie",
-      "average_rating": 7.724
+      "average_rating": 8.82
     },
     {
-      "title": "Black Panther: Wakanda Forever",
+      "title": "Nosferatu",
       "type": "movie",
-      "average_rating": 6.976
+      "average_rating": 6.736
     },
     {
-      "title": "Shutter Island",
+      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
       "type": "movie",
-      "average_rating": 8.195
+      "average_rating": 7.839
     },
     {
       "title": "The Notebook",
@@ -713,29 +713,14 @@
       "average_rating": 7.886
     },
     {
+      "title": "Tenet",
+      "type": "movie",
+      "average_rating": 7.172
+    },
+    {
       "title": "Iron Man 3",
       "type": "movie",
-      "average_rating": 6.933
-    },
-    {
-      "title": "Nosferatu",
-      "type": "movie",
-      "average_rating": 6.735
-    },
-    {
-      "title": "Arrival",
-      "type": "movie",
-      "average_rating": 7.639
-    },
-    {
-      "title": "Scary Movie",
-      "type": "movie",
-      "average_rating": 6.286
-    },
-    {
-      "title": "The Usual Suspects",
-      "type": "movie",
-      "average_rating": 8.163
+      "average_rating": 6.9
     },
     {
       "title": "Fury",
@@ -743,99 +728,14 @@
       "average_rating": 7.546
     },
     {
-      "title": "The Truman Show",
+      "title": "Ratatouille",
       "type": "movie",
-      "average_rating": 8.162
+      "average_rating": 7.851
     },
     {
-      "title": "Fifty Shades Freed",
+      "title": "Big Hero 6",
       "type": "movie",
-      "average_rating": 6.664
-    },
-    {
-      "title": "Everything Everywhere All at Once",
-      "type": "movie",
-      "average_rating": 7.7
-    },
-    {
-      "title": "Casino Royale",
-      "type": "movie",
-      "average_rating": 7.581
-    },
-    {
-      "title": "Toy Story 2",
-      "type": "movie",
-      "average_rating": 7.624
-    },
-    {
-      "title": "Black Widow",
-      "type": "movie",
-      "average_rating": 7.137
-    },
-    {
-      "title": "Inside Out 2",
-      "type": "movie",
-      "average_rating": 7.538
-    },
-    {
-      "title": "Hereditary",
-      "type": "movie",
-      "average_rating": 7.296
-    },
-    {
-      "title": "Tenet",
-      "type": "movie",
-      "average_rating": 7.172
-    },
-    {
-      "title": "Shelter",
-      "type": "movie",
-      "average_rating": 7.678
-    },
-    {
-      "title": "Black Panther",
-      "type": "movie",
-      "average_rating": 7.358
-    },
-    {
-      "title": "Troy",
-      "type": "movie",
-      "average_rating": 7.198
-    },
-    {
-      "title": "Wreck-It Ralph",
-      "type": "movie",
-      "average_rating": 7.36
-    },
-    {
-      "title": "Batman: Knightfall Part 1: Knightfall",
-      "type": "movie",
-      "average_rating": 9.076
-    },
-    {
-      "title": "Turning Red",
-      "type": "movie",
-      "average_rating": 7.314
-    },
-    {
-      "title": "Thor: Ragnarok",
-      "type": "movie",
-      "average_rating": 7.578
-    },
-    {
-      "title": "La La Land",
-      "type": "movie",
-      "average_rating": 7.9
-    },
-    {
-      "title": "Up",
-      "type": "movie",
-      "average_rating": 7.96
-    },
-    {
-      "title": "In the Grey",
-      "type": "movie",
-      "average_rating": 7.508
+      "average_rating": 7.724
     },
     {
       "title": "How to Train Your Dragon",
@@ -843,24 +743,59 @@
       "average_rating": 7.867
     },
     {
-      "title": "Deadpool",
+      "title": "Inside Out 2",
       "type": "movie",
-      "average_rating": 7.626
+      "average_rating": 7.537
     },
     {
-      "title": "Pirates of the Caribbean: Dead Man's Chest",
+      "title": "Hereditary",
       "type": "movie",
-      "average_rating": 7.394
+      "average_rating": 7.295
+    },
+    {
+      "title": "Fifty Shades Freed",
+      "type": "movie",
+      "average_rating": 6.664
+    },
+    {
+      "title": "The Truman Show",
+      "type": "movie",
+      "average_rating": 8.162
+    },
+    {
+      "title": "Shutter Island",
+      "type": "movie",
+      "average_rating": 8.194
+    },
+    {
+      "title": "The Conjuring",
+      "type": "movie",
+      "average_rating": 7.545
+    },
+    {
+      "title": "Toy Story 2",
+      "type": "movie",
+      "average_rating": 7.6
+    },
+    {
+      "title": "Up",
+      "type": "movie",
+      "average_rating": 7.96
+    },
+    {
+      "title": "Wreck-It Ralph",
+      "type": "movie",
+      "average_rating": 7.4
     },
     {
       "title": "Barbarian",
       "type": "movie",
-      "average_rating": 6.886
+      "average_rating": 6.885
     },
     {
-      "title": "Good Will Hunting",
+      "title": "Everything Everywhere All at Once",
       "type": "movie",
-      "average_rating": 8.169
+      "average_rating": 7.712
     },
     {
       "title": "Mission: Impossible - The Final Reckoning",
@@ -868,124 +803,44 @@
       "average_rating": 7.165
     },
     {
-      "title": "Hacksaw Ridge",
-      "type": "movie",
-      "average_rating": 8.191
-    },
-    {
-      "title": "My Fault",
-      "type": "movie",
-      "average_rating": 7.714
-    },
-    {
-      "title": "Beauty and the Beast",
-      "type": "movie",
-      "average_rating": 7.726
-    },
-    {
-      "title": "Evil Dead Burn",
-      "type": "movie",
-      "average_rating": 7.535
-    },
-    {
-      "title": "Frozen II",
-      "type": "movie",
-      "average_rating": 7.217
-    },
-    {
-      "title": "Batman v Superman: Dawn of Justice",
-      "type": "movie",
-      "average_rating": 6.016
-    },
-    {
-      "title": "Eternal Sunshine of the Spotless Mind",
-      "type": "movie",
-      "average_rating": 8.091
-    },
-    {
-      "title": "Despicable Me 2",
-      "type": "movie",
-      "average_rating": 6.951
-    },
-    {
-      "title": "The Nightmare Before Christmas",
-      "type": "movie",
-      "average_rating": 7.861
-    },
-    {
-      "title": "Practical Magic 2",
-      "type": "movie",
-      "average_rating": 7.172
-    },
-    {
-      "title": "Ice Age",
-      "type": "movie",
-      "average_rating": 7.388
-    },
-    {
       "title": "Saving Private Ryan",
       "type": "movie",
       "average_rating": 8.236
     },
     {
-      "title": "No Time to Die",
+      "title": "Good Will Hunting",
       "type": "movie",
-      "average_rating": 7.333
+      "average_rating": 8.169
     },
     {
-      "title": "The Substance",
+      "title": "My Fault",
       "type": "movie",
-      "average_rating": 7.13
+      "average_rating": 7.713
     },
     {
-      "title": "X-Men: Days of Future Past",
+      "title": "La La Land",
       "type": "movie",
-      "average_rating": 7.541
+      "average_rating": 7.891
     },
     {
-      "title": "John Wick: Chapter 4",
+      "title": "Black Widow",
       "type": "movie",
-      "average_rating": 7.706
+      "average_rating": 7.136
     },
     {
-      "title": "Guardians of the Galaxy Vol. 2",
+      "title": "Scary Movie",
       "type": "movie",
-      "average_rating": 7.607
+      "average_rating": 6.3
     },
     {
-      "title": "Jurassic World Rebirth",
+      "title": "Casino Royale",
       "type": "movie",
-      "average_rating": 6.234
+      "average_rating": 7.6
     },
     {
-      "title": "Gladiator II",
+      "title": "Batman: Knightfall Part 1: Knightfall",
       "type": "movie",
-      "average_rating": 6.575
-    },
-    {
-      "title": "How to Train Your Dragon 2",
-      "type": "movie",
-      "average_rating": 7.684
-    },
-    {
-      "title": "Knives Out",
-      "type": "movie",
-      "average_rating": 7.843
-    },
-    {
-      "title": "Tangled",
-      "type": "movie",
-      "average_rating": 7.617
-    },
-    {
-      "title": "The Meg",
-      "type": "movie",
-      "average_rating": 6.2
-    },
-    {
-      "title": "Thor: Love and Thunder",
-      "type": "movie",
-      "average_rating": 6.343
+      "average_rating": 9.076
     },
     {
       "title": "Little Women",
@@ -993,59 +848,104 @@
       "average_rating": 7.9
     },
     {
-      "title": "Armageddon",
+      "title": "The Nightmare Before Christmas",
       "type": "movie",
-      "average_rating": 6.834
+      "average_rating": 7.9
     },
     {
-      "title": "Doctor Strange",
+      "title": "Pirates of the Caribbean: Dead Man's Chest",
       "type": "movie",
-      "average_rating": 7.425
+      "average_rating": 7.394
     },
     {
-      "title": "Sing",
+      "title": "Black Panther",
       "type": "movie",
-      "average_rating": 7.124
+      "average_rating": 7.357
     },
     {
-      "title": "Despicable Me",
+      "title": "Beauty and the Beast",
       "type": "movie",
-      "average_rating": 7.264
+      "average_rating": 7.726
     },
     {
-      "title": "The Devil Wears Prada 2",
+      "title": "Frozen II",
       "type": "movie",
-      "average_rating": 7.003
+      "average_rating": 7.217
     },
     {
-      "title": "The Punisher: One Last Kill",
+      "title": "Turning Red",
       "type": "movie",
-      "average_rating": 8.226
+      "average_rating": 7.3
     },
     {
-      "title": "Talk to Me",
+      "title": "Thor: Ragnarok",
       "type": "movie",
-      "average_rating": 7.134
+      "average_rating": 7.578
+    },
+    {
+      "title": "Troy",
+      "type": "movie",
+      "average_rating": 7.198
+    },
+    {
+      "title": "Evil Dead Burn",
+      "type": "movie",
+      "average_rating": 7.539
+    },
+    {
+      "title": "Deadpool",
+      "type": "movie",
+      "average_rating": 7.626
+    },
+    {
+      "title": "Knives Out",
+      "type": "movie",
+      "average_rating": 7.843
+    },
+    {
+      "title": "Ice Age",
+      "type": "movie",
+      "average_rating": 7.388
+    },
+    {
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "type": "movie",
+      "average_rating": 8.091
     },
     {
       "title": "Godzilla: King of the Monsters",
       "type": "movie",
-      "average_rating": 6.679
+      "average_rating": 6.678
     },
     {
-      "title": "Puss in Boots: The Last Wish",
+      "title": "No Time to Die",
       "type": "movie",
-      "average_rating": 8.217
+      "average_rating": 7.3
     },
     {
-      "title": "Face/Off",
+      "title": "How to Train Your Dragon 2",
       "type": "movie",
-      "average_rating": 7.063
+      "average_rating": 7.7
     },
     {
-      "title": "The Grand Budapest Hotel",
+      "title": "Hacksaw Ridge",
       "type": "movie",
-      "average_rating": 8.026
+      "average_rating": 8.191
+    },
+    {
+      "title": "Despicable Me 2",
+      "type": "movie",
+      "average_rating": 6.951
+    },
+    {
+      "title": "Batman v Superman: Dawn of Justice",
+      "type": "movie",
+      "average_rating": 6.016
+    },
+    {
+      "title": "Bad Boys for Life",
+      "type": "movie",
+      "average_rating": 7.099
     },
     {
       "title": "Con Air",
@@ -1053,59 +953,59 @@
       "average_rating": 6.789
     },
     {
-      "title": "Sonic the Hedgehog 3",
+      "title": "Practical Magic 2",
       "type": "movie",
-      "average_rating": 7.6
-    },
-    {
-      "title": "Bad Boys for Life",
-      "type": "movie",
-      "average_rating": 7.1
-    },
-    {
-      "title": "The Social Network",
-      "type": "movie",
-      "average_rating": 7.4
-    },
-    {
-      "title": "A Minecraft Movie",
-      "type": "movie",
-      "average_rating": 6.183
-    },
-    {
-      "title": "Ant-Man",
-      "type": "movie",
-      "average_rating": 7.066
-    },
-    {
-      "title": "Masters of the Universe",
-      "type": "movie",
-      "average_rating": 7.1
-    },
-    {
-      "title": "28 Years Later",
-      "type": "movie",
-      "average_rating": 6.594
-    },
-    {
-      "title": "Thor",
-      "type": "movie",
-      "average_rating": 6.772
+      "average_rating": 7.2
     },
     {
       "title": "Red One",
       "type": "movie",
-      "average_rating": 6.926
+      "average_rating": 6.925
     },
     {
-      "title": "Godzilla x Kong: The New Empire",
+      "title": "In the Grey",
       "type": "movie",
-      "average_rating": 7.022
+      "average_rating": 7.508
     },
     {
-      "title": "Facing El Chapo",
+      "title": "X-Men: Days of Future Past",
       "type": "movie",
-      "average_rating": 8.733
+      "average_rating": 7.541
+    },
+    {
+      "title": "Face/Off",
+      "type": "movie",
+      "average_rating": 7.062
+    },
+    {
+      "title": "The Meg",
+      "type": "movie",
+      "average_rating": 6.244
+    },
+    {
+      "title": "The Devil Wears Prada 2",
+      "type": "movie",
+      "average_rating": 6.999
+    },
+    {
+      "title": "Guardians of the Galaxy Vol. 2",
+      "type": "movie",
+      "average_rating": 7.607
+    },
+    {
+      "title": "Sing",
+      "type": "movie",
+      "average_rating": 7.124
+    },
+    {
+      "title": "Armageddon",
+      "type": "movie",
+      "average_rating": 6.835
+    },
+    {
+      "title": "Gladiator II",
+      "type": "movie",
+      "average_rating": 6.575
     },
     {
       "title": "Bullet Train",
@@ -1113,64 +1013,44 @@
       "average_rating": 7.402
     },
     {
-      "title": "The Gorge",
+      "title": "Talk to Me",
       "type": "movie",
-      "average_rating": 7.707
+      "average_rating": 7.1
+    },
+    {
+      "title": "Doctor Strange",
+      "type": "movie",
+      "average_rating": 7.425
+    },
+    {
+      "title": "The Substance",
+      "type": "movie",
+      "average_rating": 7.1
+    },
+    {
+      "title": "Thor",
+      "type": "movie",
+      "average_rating": 6.771
+    },
+    {
+      "title": "Tangled",
+      "type": "movie",
+      "average_rating": 7.617
+    },
+    {
+      "title": "Thor: Love and Thunder",
+      "type": "movie",
+      "average_rating": 6.343
+    },
+    {
+      "title": "The Equalizer",
+      "type": "movie",
+      "average_rating": 7.296
     },
     {
       "title": "Wicked",
       "type": "movie",
-      "average_rating": 6.9
-    },
-    {
-      "title": "Red Notice",
-      "type": "movie",
-      "average_rating": 6.704
-    },
-    {
-      "title": "Kung Fu Panda",
-      "type": "movie",
-      "average_rating": 7.347
-    },
-    {
-      "title": "Aquaman and the Lost Kingdom",
-      "type": "movie",
-      "average_rating": 6.475
-    },
-    {
-      "title": "The Beekeeper",
-      "type": "movie",
-      "average_rating": 7.275
-    },
-    {
-      "title": "The Suicide Squad",
-      "type": "movie",
-      "average_rating": 7.432
-    },
-    {
-      "title": "No Country for Old Men",
-      "type": "movie",
-      "average_rating": 7.95
-    },
-    {
-      "title": "Predator: Badlands",
-      "type": "movie",
-      "average_rating": 7.837
-    },
-    {
-      "title": "The Incredible Hulk",
-      "type": "movie",
-      "average_rating": 6.266
-    },
-    {
-      "title": "A Working Man",
-      "type": "movie",
-      "average_rating": 6.657
-    },
-    {
-      "title": "Ne Zha 2",
-      "type": "movie",
-      "average_rating": 8.194
+      "average_rating": 6.907
     },
     {
       "title": "The Revenant",
@@ -1178,39 +1058,89 @@
       "average_rating": 7.543
     },
     {
-      "title": "Charlie and the Chocolate Factory",
+      "title": "The Boy and the Heron",
       "type": "movie",
-      "average_rating": 7.037
+      "average_rating": 7.4
     },
     {
-      "title": "White Chicks",
+      "title": "John Wick: Chapter 4",
       "type": "movie",
-      "average_rating": 6.964
+      "average_rating": 7.7
     },
     {
-      "title": "Moana 2",
+      "title": "The Grand Budapest Hotel",
       "type": "movie",
-      "average_rating": 7.0
+      "average_rating": 8.026
     },
     {
-      "title": "Greenland 2: Migration",
+      "title": "Despicable Me",
       "type": "movie",
-      "average_rating": 6.361
+      "average_rating": 7.264
     },
     {
-      "title": "Mortal Kombat II",
+      "title": "28 Years Later",
       "type": "movie",
-      "average_rating": 7.706
+      "average_rating": 6.594
     },
     {
-      "title": "Shrek 2",
+      "title": "The Social Network",
       "type": "movie",
-      "average_rating": 7.334
+      "average_rating": 7.381
     },
     {
-      "title": "How to Train Your Dragon",
+      "title": "Kung Fu Panda",
       "type": "movie",
-      "average_rating": 7.919
+      "average_rating": 7.347
+    },
+    {
+      "title": "Puss in Boots: The Last Wish",
+      "type": "movie",
+      "average_rating": 8.218
+    },
+    {
+      "title": "Ant-Man",
+      "type": "movie",
+      "average_rating": 7.066
+    },
+    {
+      "title": "Jurassic World Rebirth",
+      "type": "movie",
+      "average_rating": 6.2
+    },
+    {
+      "title": "Geostorm",
+      "type": "movie",
+      "average_rating": 6.124
+    },
+    {
+      "title": "The Gorge",
+      "type": "movie",
+      "average_rating": 7.707
+    },
+    {
+      "title": "Green Book",
+      "type": "movie",
+      "average_rating": 8.2
+    },
+    {
+      "title": "A Quiet Place: Day One",
+      "type": "movie",
+      "average_rating": 6.62
+    },
+    {
+      "title": "No Country for Old Men",
+      "type": "movie",
+      "average_rating": 7.949
+    },
+    {
+      "title": "A Minecraft Movie",
+      "type": "movie",
+      "average_rating": 6.182
+    },
+    {
+      "title": "Shelter",
+      "type": "movie",
+      "average_rating": 7.677
     },
     {
       "title": "Baby Driver",
@@ -1218,79 +1148,24 @@
       "average_rating": 7.444
     },
     {
-      "title": "Anora",
+      "title": "Facing El Chapo",
       "type": "movie",
-      "average_rating": 7.075
-    },
-    {
-      "title": "A Quiet Place: Day One",
-      "type": "movie",
-      "average_rating": 6.622
-    },
-    {
-      "title": "War Machine",
-      "type": "movie",
-      "average_rating": 7.504
-    },
-    {
-      "title": "Cars 2",
-      "type": "movie",
-      "average_rating": 6.202
-    },
-    {
-      "title": "Furiosa: A Mad Max Saga",
-      "type": "movie",
-      "average_rating": 7.438
+      "average_rating": 8.73
     },
     {
       "title": "Love Actually",
       "type": "movie",
-      "average_rating": 7.1
-    },
-    {
-      "title": "The Incredibles",
-      "type": "movie",
-      "average_rating": 7.73
-    },
-    {
-      "title": "X-Men: Apocalypse",
-      "type": "movie",
-      "average_rating": 6.531
-    },
-    {
-      "title": "Cinderella",
-      "type": "movie",
-      "average_rating": 6.826
-    },
-    {
-      "title": "Fall",
-      "type": "movie",
-      "average_rating": 7.152
-    },
-    {
-      "title": "Geostorm",
-      "type": "movie",
-      "average_rating": 6.125
-    },
-    {
-      "title": "Lone Survivor",
-      "type": "movie",
-      "average_rating": 7.429
+      "average_rating": 7.099
     },
     {
       "title": "UNABOMBER",
       "type": "movie",
-      "average_rating": 6.575
+      "average_rating": 6.569
     },
     {
-      "title": "Mulan",
+      "title": "Red Notice",
       "type": "movie",
-      "average_rating": 7.9
-    },
-    {
-      "title": "Jumanji: The Next Level",
-      "type": "movie",
-      "average_rating": 6.862
+      "average_rating": 6.703
     },
     {
       "title": "The Mummy",
@@ -1298,177 +1173,17 @@
       "average_rating": 7.005
     },
     {
-      "title": "Catch Me If You Can",
-      "type": "movie",
-      "average_rating": 7.978
-    },
-    {
       "title": "The Fifth Element",
       "type": "movie",
       "average_rating": 7.596
     },
     {
-      "title": "John Wick: Chapter 2",
+      "title": "Cars 2",
       "type": "movie",
-      "average_rating": 7.347
-    },
-    {
-      "title": "Toy Story 4",
-      "type": "movie",
-      "average_rating": 7.459
-    },
-    {
-      "title": "The Boy and the Heron",
-      "type": "movie",
-      "average_rating": 7.382
-    },
-    {
-      "title": "It",
-      "type": "movie",
-      "average_rating": 7.241
-    },
-    {
-      "title": "Ready Player One",
-      "type": "movie",
-      "average_rating": 7.582
-    },
-    {
-      "title": "1917",
-      "type": "movie",
-      "average_rating": 7.985
-    },
-    {
-      "title": "Soul",
-      "type": "movie",
-      "average_rating": 8.084
-    },
-    {
-      "title": "Ballerina",
-      "type": "movie",
-      "average_rating": 7.254
-    },
-    {
-      "title": "The Invite",
-      "type": "movie",
-      "average_rating": 7.184
-    },
-    {
-      "title": "Ant-Man and the Wasp",
-      "type": "movie",
-      "average_rating": 6.891
-    },
-    {
-      "title": "Deadpool 2",
-      "type": "movie",
-      "average_rating": 7.488
-    },
-    {
-      "title": "Beauty and the Beast",
-      "type": "movie",
-      "average_rating": 7.0
-    },
-    {
-      "title": "Kingdom of Heaven",
-      "type": "movie",
-      "average_rating": 7.109
-    },
-    {
-      "title": "Star Wars: The Last Jedi",
-      "type": "movie",
-      "average_rating": 6.726
+      "average_rating": 6.202
     },
     {
       "title": "Raya and the Last Dragon",
-      "type": "movie",
-      "average_rating": 7.782
-    },
-    {
-      "title": "Final Destination Bloodlines",
-      "type": "movie",
-      "average_rating": 7.023
-    },
-    {
-      "title": "The Equalizer",
-      "type": "movie",
-      "average_rating": 7.297
-    },
-    {
-      "title": "Star Wars: The Force Awakens",
-      "type": "movie",
-      "average_rating": 7.237
-    },
-    {
-      "title": "The Wrecking Crew",
-      "type": "movie",
-      "average_rating": 7.069
-    },
-    {
-      "title": "Elf",
-      "type": "movie",
-      "average_rating": 6.674
-    },
-    {
-      "title": "Jurassic World",
-      "type": "movie",
-      "average_rating": 6.702
-    },
-    {
-      "title": "The Gangster, the Cop, the Devil",
-      "type": "movie",
-      "average_rating": 7.887
-    },
-    {
-      "title": "Kong: Skull Island",
-      "type": "movie",
-      "average_rating": 6.557
-    },
-    {
-      "title": "Captain Marvel",
-      "type": "movie",
-      "average_rating": 6.761
-    },
-    {
-      "title": "Zack Snyder's Justice League",
-      "type": "movie",
-      "average_rating": 8.066
-    },
-    {
-      "title": "Thor: The Dark World",
-      "type": "movie",
-      "average_rating": 6.503
-    },
-    {
-      "title": "Madagascar",
-      "type": "movie",
-      "average_rating": 6.935
-    },
-    {
-      "title": "Good Luck, Have Fun, Don't Die",
-      "type": "movie",
-      "average_rating": 7.103
-    },
-    {
-      "title": "Pride & Prejudice",
-      "type": "movie",
-      "average_rating": 8.05
-    },
-    {
-      "title": "How to Train Your Dragon: The Hidden World",
-      "type": "movie",
-      "average_rating": 7.747
-    },
-    {
-      "title": "The Death of Robin Hood",
-      "type": "movie",
-      "average_rating": 6.7
-    },
-    {
-      "title": "Ice Age: Continental Drift",
-      "type": "movie",
-      "average_rating": 6.396
-    },
-    {
-      "title": "Toy Story 3",
       "type": "movie",
       "average_rating": 7.8
     },
@@ -1478,39 +1193,99 @@
       "average_rating": 7.452
     },
     {
-      "title": "Captain America: The Winter Soldier",
+      "title": "White Chicks",
       "type": "movie",
-      "average_rating": 7.652
+      "average_rating": 6.964
     },
     {
-      "title": "Green Book",
+      "title": "The Incredibles",
       "type": "movie",
-      "average_rating": 8.224
+      "average_rating": 7.729
     },
     {
-      "title": "Eyes Wide Shut",
+      "title": "Godzilla x Kong: The New Empire",
       "type": "movie",
-      "average_rating": 7.481
+      "average_rating": 7.021
     },
     {
-      "title": "It Chapter Two",
+      "title": "Lone Survivor",
       "type": "movie",
-      "average_rating": 6.825
+      "average_rating": 7.429
     },
     {
-      "title": "The Love Hypothesis",
+      "title": "Alien: Covenant",
       "type": "movie",
-      "average_rating": 7.8
+      "average_rating": 6.194
     },
     {
-      "title": "Glass Onion: A Knives Out Mystery",
+      "title": "The Gangster, the Cop, the Devil",
       "type": "movie",
-      "average_rating": 7.015
+      "average_rating": 7.883
     },
     {
-      "title": "Van Helsing",
+      "title": "The Incredible Hulk",
       "type": "movie",
-      "average_rating": 6.434
+      "average_rating": 6.3
+    },
+    {
+      "title": "Ready Player One",
+      "type": "movie",
+      "average_rating": 7.582
+    },
+    {
+      "title": "Elf",
+      "type": "movie",
+      "average_rating": 6.674
+    },
+    {
+      "title": "Mortal Kombat II",
+      "type": "movie",
+      "average_rating": 7.704
+    },
+    {
+      "title": "Sonic the Hedgehog 3",
+      "type": "movie",
+      "average_rating": 7.594
+    },
+    {
+      "title": "The Suicide Squad",
+      "type": "movie",
+      "average_rating": 7.432
+    },
+    {
+      "title": "The Beekeeper",
+      "type": "movie",
+      "average_rating": 7.3
+    },
+    {
+      "title": "Aquaman and the Lost Kingdom",
+      "type": "movie",
+      "average_rating": 6.475
+    },
+    {
+      "title": "Jumanji: The Next Level",
+      "type": "movie",
+      "average_rating": 6.862
+    },
+    {
+      "title": "Moana 2",
+      "type": "movie",
+      "average_rating": 6.997
+    },
+    {
+      "title": "Charlie and the Chocolate Factory",
+      "type": "movie",
+      "average_rating": 7.037
+    },
+    {
+      "title": "Ballerina",
+      "type": "movie",
+      "average_rating": 7.254
+    },
+    {
+      "title": "Furiosa: A Mad Max Saga",
+      "type": "movie",
+      "average_rating": 7.438
     },
     {
       "title": "A Silent Voice: The Movie",
@@ -1518,69 +1293,44 @@
       "average_rating": 8.398
     },
     {
-      "title": "Venom: The Last Dance",
+      "title": "The Invite",
       "type": "movie",
-      "average_rating": 6.658
+      "average_rating": 7.182
     },
     {
-      "title": "Ocean's Eleven",
+      "title": "Cinderella",
       "type": "movie",
-      "average_rating": 7.469
+      "average_rating": 6.826
     },
     {
-      "title": "The Drama",
+      "title": "Toy Story 3",
       "type": "movie",
-      "average_rating": 6.9
+      "average_rating": 7.819
     },
     {
-      "title": "Cars",
+      "title": "Fall",
       "type": "movie",
-      "average_rating": 7.066
+      "average_rating": 7.151
     },
     {
-      "title": "Call Me by Your Name",
+      "title": "Ne Zha 2",
+      "type": "movie",
+      "average_rating": 8.193
+    },
+    {
+      "title": "It",
+      "type": "movie",
+      "average_rating": 7.241
+    },
+    {
+      "title": "Catch Me If You Can",
+      "type": "movie",
+      "average_rating": 7.978
+    },
+    {
+      "title": "Soul",
       "type": "movie",
       "average_rating": 8.1
-    },
-    {
-      "title": "Skyfall",
-      "type": "movie",
-      "average_rating": 7.269
-    },
-    {
-      "title": "Ant-Man and the Wasp: Quantumania",
-      "type": "movie",
-      "average_rating": 6.193
-    },
-    {
-      "title": "Despicable Me 4",
-      "type": "movie",
-      "average_rating": 6.95
-    },
-    {
-      "title": "Now You See Me: Now You Don't",
-      "type": "movie",
-      "average_rating": 6.431
-    },
-    {
-      "title": "Mickey 17",
-      "type": "movie",
-      "average_rating": 6.822
-    },
-    {
-      "title": "Godzilla",
-      "type": "movie",
-      "average_rating": 6.371
-    },
-    {
-      "title": "Real Steel",
-      "type": "movie",
-      "average_rating": 7.157
-    },
-    {
-      "title": "Jurassic Park",
-      "type": "movie",
-      "average_rating": 7.977
     },
     {
       "title": "The Holiday",
@@ -1588,9 +1338,99 @@
       "average_rating": 7.099
     },
     {
-      "title": "Jurassic World: Fallen Kingdom",
+      "title": "How to Train Your Dragon",
       "type": "movie",
-      "average_rating": 6.517
+      "average_rating": 7.9
+    },
+    {
+      "title": "Toy Story 4",
+      "type": "movie",
+      "average_rating": 7.5
+    },
+    {
+      "title": "Eyes Wide Shut",
+      "type": "movie",
+      "average_rating": 7.48
+    },
+    {
+      "title": "Call Me by Your Name",
+      "type": "movie",
+      "average_rating": 8.071
+    },
+    {
+      "title": "Shrek 2",
+      "type": "movie",
+      "average_rating": 7.333
+    },
+    {
+      "title": "Mickey 17",
+      "type": "movie",
+      "average_rating": 6.823
+    },
+    {
+      "title": "Deadpool 2",
+      "type": "movie",
+      "average_rating": 7.487
+    },
+    {
+      "title": "Star Wars: The Last Jedi",
+      "type": "movie",
+      "average_rating": 6.726
+    },
+    {
+      "title": "John Wick: Chapter 2",
+      "type": "movie",
+      "average_rating": 7.347
+    },
+    {
+      "title": "The Punisher: One Last Kill",
+      "type": "movie",
+      "average_rating": 8.226
+    },
+    {
+      "title": "Mulan",
+      "type": "movie",
+      "average_rating": 7.9
+    },
+    {
+      "title": "Masters of the Universe",
+      "type": "movie",
+      "average_rating": 7.057
+    },
+    {
+      "title": "Ant-Man and the Wasp",
+      "type": "movie",
+      "average_rating": 6.9
+    },
+    {
+      "title": "A Working Man",
+      "type": "movie",
+      "average_rating": 6.657
+    },
+    {
+      "title": "Beauty and the Beast",
+      "type": "movie",
+      "average_rating": 6.977
+    },
+    {
+      "title": "Greenland 2: Migration",
+      "type": "movie",
+      "average_rating": 6.361
+    },
+    {
+      "title": "The Wrecking Crew",
+      "type": "movie",
+      "average_rating": 7.069
+    },
+    {
+      "title": "Predator: Badlands",
+      "type": "movie",
+      "average_rating": 7.836
+    },
+    {
+      "title": "Zack Snyder's Justice League",
+      "type": "movie",
+      "average_rating": 8.066
     },
     {
       "title": "Eternals",
@@ -1598,29 +1438,74 @@
       "average_rating": 6.735
     },
     {
-      "title": "Tuner",
+      "title": "Ant-Man and the Wasp: Quantumania",
       "type": "movie",
-      "average_rating": 7.5
+      "average_rating": 6.192
     },
     {
-      "title": "Midsommar",
+      "title": "Killers of the Flower Moon",
       "type": "movie",
-      "average_rating": 7.139
+      "average_rating": 7.394
     },
     {
-      "title": "American Gangster",
+      "title": "Pride & Prejudice",
       "type": "movie",
-      "average_rating": 7.599
+      "average_rating": 8.049
     },
     {
-      "title": "Sicario",
+      "title": "Madagascar",
       "type": "movie",
-      "average_rating": 7.443
+      "average_rating": 6.935
     },
     {
-      "title": "In the Heart of the Sea",
+      "title": "X-Men: Apocalypse",
       "type": "movie",
-      "average_rating": 6.793
+      "average_rating": 6.532
+    },
+    {
+      "title": "Encanto",
+      "type": "movie",
+      "average_rating": 7.56
+    },
+    {
+      "title": "It Chapter Two",
+      "type": "movie",
+      "average_rating": 6.826
+    },
+    {
+      "title": "Exit 8",
+      "type": "movie",
+      "average_rating": 6.985
+    },
+    {
+      "title": "Star Wars: The Force Awakens",
+      "type": "movie",
+      "average_rating": 7.236
+    },
+    {
+      "title": "How to Train Your Dragon: The Hidden World",
+      "type": "movie",
+      "average_rating": 7.7
+    },
+    {
+      "title": "Anora",
+      "type": "movie",
+      "average_rating": 7.076
+    },
+    {
+      "title": "1917",
+      "type": "movie",
+      "average_rating": 7.985
+    },
+    {
+      "title": "Kingdom of Heaven",
+      "type": "movie",
+      "average_rating": 7.108
+    },
+    {
+      "title": "Ocean's Eleven",
+      "type": "movie",
+      "average_rating": 7.47
     },
     {
       "title": "Man of Steel",
@@ -1630,192 +1515,127 @@
     {
       "title": "The Sheep Detectives",
       "type": "movie",
-      "average_rating": 7.861
+      "average_rating": 7.856
     },
     {
-      "title": "Her",
+      "title": "Final Destination Bloodlines",
       "type": "movie",
-      "average_rating": 7.832
+      "average_rating": 7.02
     },
     {
-      "title": "The Lion King",
+      "title": "In the Heart of the Sea",
       "type": "movie",
-      "average_rating": 7.1
+      "average_rating": 6.793
     },
     {
-      "title": "Edge of Tomorrow",
+      "title": "The Holdovers",
       "type": "movie",
-      "average_rating": 7.644
+      "average_rating": 7.647
     },
     {
-      "title": "John Wick: Chapter 3 - Parabellum",
+      "title": "Jurassic Park",
       "type": "movie",
-      "average_rating": 7.437
-    },
-    {
-      "title": "Leave the World Behind",
-      "type": "movie",
-      "average_rating": 6.365
-    },
-    {
-      "title": "Saw",
-      "type": "movie",
-      "average_rating": 7.43
-    },
-    {
-      "title": "Constantine",
-      "type": "movie",
-      "average_rating": 7.217
+      "average_rating": 7.977
     },
     {
       "title": "Scream 7",
       "type": "movie",
-      "average_rating": 6.207
+      "average_rating": 6.202
     },
     {
-      "title": "Encanto",
+      "title": "War Machine",
       "type": "movie",
-      "average_rating": 7.561
+      "average_rating": 7.503
     },
     {
-      "title": "Shrek Forever After",
-      "type": "movie",
-      "average_rating": 6.4
-    },
-    {
-      "title": "Pacific Rim",
-      "type": "movie",
-      "average_rating": 6.951
-    },
-    {
-      "title": "Shrek the Third",
-      "type": "movie",
-      "average_rating": 6.317
-    },
-    {
-      "title": "Exit 8",
-      "type": "movie",
-      "average_rating": 6.987
-    },
-    {
-      "title": "Transformers One",
-      "type": "movie",
-      "average_rating": 7.974
-    },
-    {
-      "title": "Alien: Covenant",
-      "type": "movie",
-      "average_rating": 6.194
-    },
-    {
-      "title": "Lilo & Stitch",
-      "type": "movie",
-      "average_rating": 7.168
-    },
-    {
-      "title": "Captain America: The First Avenger",
-      "type": "movie",
-      "average_rating": 7.013
-    },
-    {
-      "title": "Lolita",
+      "title": "Cars",
       "type": "movie",
       "average_rating": 7.1
     },
     {
-      "title": "Poor Things",
+      "title": "American Gangster",
       "type": "movie",
-      "average_rating": 7.6
+      "average_rating": 7.598
     },
     {
-      "title": "Jurassic World Dominion",
+      "title": "Venom: The Last Dance",
       "type": "movie",
-      "average_rating": 6.57
+      "average_rating": 6.658
     },
     {
-      "title": "Justice League",
+      "title": "Kong: Skull Island",
       "type": "movie",
-      "average_rating": 6.1
+      "average_rating": 6.6
     },
     {
-      "title": "Alien: Romulus",
+      "title": "Thor: The Dark World",
       "type": "movie",
-      "average_rating": 7.2
+      "average_rating": 6.503
     },
     {
-      "title": "Dolittle",
+      "title": "Despicable Me 4",
       "type": "movie",
-      "average_rating": 6.561
+      "average_rating": 6.948
+    },
+    {
+      "title": "Now You See Me: Now You Don't",
+      "type": "movie",
+      "average_rating": 6.433
+    },
+    {
+      "title": "Jurassic World",
+      "type": "movie",
+      "average_rating": 6.702
+    },
+    {
+      "title": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+      "type": "movie",
+      "average_rating": 8.23
     },
     {
       "title": "GOAT",
       "type": "movie",
-      "average_rating": 7.999
+      "average_rating": 7.992
     },
     {
-      "title": "Aladdin",
+      "title": "Captain America: The Winter Soldier",
       "type": "movie",
-      "average_rating": 7.658
+      "average_rating": 7.651
     },
     {
-      "title": "Crime 101",
+      "title": "The Lion King",
       "type": "movie",
-      "average_rating": 7.022
+      "average_rating": 7.089
     },
     {
-      "title": "American Psycho",
+      "title": "Skyfall",
       "type": "movie",
-      "average_rating": 7.4
+      "average_rating": 7.269
     },
     {
-      "title": "Nightcrawler",
+      "title": "Godzilla",
       "type": "movie",
-      "average_rating": 7.707
+      "average_rating": 6.371
     },
     {
-      "title": "Scream",
+      "title": "The Drama",
       "type": "movie",
-      "average_rating": 7.44
+      "average_rating": 6.913
     },
     {
-      "title": "Kung Fu Panda 4",
+      "title": "Captain Marvel",
       "type": "movie",
-      "average_rating": 6.974
+      "average_rating": 6.761
     },
     {
-      "title": "The Emperor's New Groove",
+      "title": "Dungeons & Dragons: Honor Among Thieves",
       "type": "movie",
-      "average_rating": 7.564
+      "average_rating": 7.351
     },
     {
-      "title": "300",
+      "title": "The Love Hypothesis",
       "type": "movie",
-      "average_rating": 7.2
-    },
-    {
-      "title": "Men in Black",
-      "type": "movie",
-      "average_rating": 7.235
-    },
-    {
-      "title": "Flow",
-      "type": "movie",
-      "average_rating": 8.0
-    },
-    {
-      "title": "Cast Away",
-      "type": "movie",
-      "average_rating": 7.667
-    },
-    {
-      "title": "War for the Planet of the Apes",
-      "type": "movie",
-      "average_rating": 7.229
-    },
-    {
-      "title": "Shin Godzilla",
-      "type": "movie",
-      "average_rating": 7.258
+      "average_rating": 7.825
     },
     {
       "title": "The Equalizer 2",
@@ -1823,134 +1643,74 @@
       "average_rating": 6.799
     },
     {
-      "title": "Fantastic Beasts and Where to Find Them",
-      "type": "movie",
-      "average_rating": 7.3
-    },
-    {
-      "title": "Transformers: Rise of the Beasts",
-      "type": "movie",
-      "average_rating": 7.146
-    },
-    {
-      "title": "Ralph Breaks the Internet",
-      "type": "movie",
-      "average_rating": 7.143
-    },
-    {
-      "title": "Frankenstein",
-      "type": "movie",
-      "average_rating": 7.6
-    },
-    {
-      "title": "Lee Cronin's The Mummy",
-      "type": "movie",
-      "average_rating": 7.8
-    },
-    {
-      "title": "Spectre",
-      "type": "movie",
-      "average_rating": 6.6
-    },
-    {
-      "title": "The Twilight Saga: Breaking Dawn - Part 1",
-      "type": "movie",
-      "average_rating": 6.175
-    },
-    {
       "title": "Challengers",
       "type": "movie",
-      "average_rating": 6.9
+      "average_rating": 6.906
     },
     {
-      "title": "The Conjuring: Last Rites",
+      "title": "Saw",
       "type": "movie",
-      "average_rating": 6.949
+      "average_rating": 7.431
     },
     {
-      "title": "Brave",
+      "title": "Scream",
       "type": "movie",
-      "average_rating": 7.0
+      "average_rating": 7.44
     },
     {
-      "title": "Kingsman: The Secret Service",
+      "title": "Sicario",
       "type": "movie",
-      "average_rating": 7.615
+      "average_rating": 7.443
     },
     {
-      "title": "xXx: Return of Xander Cage",
+      "title": "American Psycho",
       "type": "movie",
-      "average_rating": 6.124
+      "average_rating": 7.4
     },
     {
-      "title": "Ice Age: Collision Course",
+      "title": "Cast Away",
       "type": "movie",
-      "average_rating": 6.119
+      "average_rating": 7.667
     },
     {
-      "title": "Don't Look Up",
+      "title": "Her",
       "type": "movie",
-      "average_rating": 7.049
+      "average_rating": 7.832
     },
     {
-      "title": "Killers of the Flower Moon",
+      "title": "Lolita",
       "type": "movie",
-      "average_rating": 7.394
+      "average_rating": 7.1
     },
     {
-      "title": "Mission: Impossible - Fallout",
+      "title": "Constantine",
       "type": "movie",
-      "average_rating": 7.454
+      "average_rating": 7.217
     },
     {
-      "title": "Kingdom of the Planet of the Apes",
+      "title": "Captain America: The First Avenger",
       "type": "movie",
-      "average_rating": 7.04
+      "average_rating": 7.013
     },
     {
-      "title": "The Good Dinosaur",
+      "title": "Justice League",
       "type": "movie",
-      "average_rating": 6.755
+      "average_rating": 6.062
     },
     {
-      "title": "Free Guy",
+      "title": "Aladdin",
       "type": "movie",
-      "average_rating": 7.42
+      "average_rating": 7.658
     },
     {
-      "title": "Animals",
+      "title": "Nightcrawler",
       "type": "movie",
-      "average_rating": 6.795
+      "average_rating": 7.707
     },
     {
-      "title": "Karate Kid: Legends",
+      "title": "Real Steel",
       "type": "movie",
-      "average_rating": 6.981
-    },
-    {
-      "title": "Mean Girls",
-      "type": "movie",
-      "average_rating": 7.228
-    },
-    {
-      "title": "American Pie",
-      "type": "movie",
-      "average_rating": 6.692
-    },
-    {
-      "title": "Black Adam",
-      "type": "movie",
-      "average_rating": 6.738
-    },
-    {
-      "title": "Fantastic Beasts: The Secrets of Dumbledore",
-      "type": "movie",
-      "average_rating": 6.618
-    },
-    {
-      "title": "The Flash",
-      "type": "movie",
-      "average_rating": 6.592
+      "average_rating": 7.158
     },
     {
       "title": "Ponyo",
@@ -1958,14 +1718,134 @@
       "average_rating": 7.759
     },
     {
-      "title": "The Holdovers",
+      "title": "Lilo & Stitch",
       "type": "movie",
-      "average_rating": 7.645
+      "average_rating": 7.168
     },
     {
-      "title": "Star Wars: The Rise of Skywalker",
+      "title": "Mean Girls",
       "type": "movie",
-      "average_rating": 6.234
+      "average_rating": 7.228
+    },
+    {
+      "title": "Van Helsing",
+      "type": "movie",
+      "average_rating": 6.434
+    },
+    {
+      "title": "Good Luck, Have Fun, Don't Die",
+      "type": "movie",
+      "average_rating": 7.103
+    },
+    {
+      "title": "Shin Godzilla",
+      "type": "movie",
+      "average_rating": 7.3
+    },
+    {
+      "title": "Free Guy",
+      "type": "movie",
+      "average_rating": 7.419
+    },
+    {
+      "title": "Ice Age: Continental Drift",
+      "type": "movie",
+      "average_rating": 6.395
+    },
+    {
+      "title": "Flow",
+      "type": "movie",
+      "average_rating": 8.042
+    },
+    {
+      "title": "John Wick: Chapter 3 - Parabellum",
+      "type": "movie",
+      "average_rating": 7.437
+    },
+    {
+      "title": "Glass Onion: A Knives Out Mystery",
+      "type": "movie",
+      "average_rating": 7.014
+    },
+    {
+      "title": "Jurassic World: Fallen Kingdom",
+      "type": "movie",
+      "average_rating": 6.517
+    },
+    {
+      "title": "The Death of Robin Hood",
+      "type": "movie",
+      "average_rating": 6.7
+    },
+    {
+      "title": "Madagascar: Escape 2 Africa",
+      "type": "movie",
+      "average_rating": 6.539
+    },
+    {
+      "title": "Cars 3",
+      "type": "movie",
+      "average_rating": 6.864
+    },
+    {
+      "title": "Wonka",
+      "type": "movie",
+      "average_rating": 7.03
+    },
+    {
+      "title": "All Quiet on the Western Front",
+      "type": "movie",
+      "average_rating": 7.738
+    },
+    {
+      "title": "Tuner",
+      "type": "movie",
+      "average_rating": 7.539
+    },
+    {
+      "title": "War for the Planet of the Apes",
+      "type": "movie",
+      "average_rating": 7.2
+    },
+    {
+      "title": "Midsommar",
+      "type": "movie",
+      "average_rating": 7.139
+    },
+    {
+      "title": "Shrek Forever After",
+      "type": "movie",
+      "average_rating": 6.416
+    },
+    {
+      "title": "Nobody",
+      "type": "movie",
+      "average_rating": 7.848
+    },
+    {
+      "title": "300",
+      "type": "movie",
+      "average_rating": 7.212
+    },
+    {
+      "title": "The Emperor's New Groove",
+      "type": "movie",
+      "average_rating": 7.564
+    },
+    {
+      "title": "Men in Black",
+      "type": "movie",
+      "average_rating": 7.235
+    },
+    {
+      "title": "Edge of Tomorrow",
+      "type": "movie",
+      "average_rating": 7.644
+    },
+    {
+      "title": "Karate Kid: Legends",
+      "type": "movie",
+      "average_rating": 6.982
     },
     {
       "title": "Mission: Impossible - Dead Reckoning Part One",
@@ -1973,9 +1853,104 @@
       "average_rating": 7.498
     },
     {
-      "title": "Hokum",
+      "title": "American Pie",
       "type": "movie",
-      "average_rating": 6.8
+      "average_rating": 6.692
+    },
+    {
+      "title": "Poor Things",
+      "type": "movie",
+      "average_rating": 7.623
+    },
+    {
+      "title": "Kingdom of the Planet of the Apes",
+      "type": "movie",
+      "average_rating": 7.039
+    },
+    {
+      "title": "Spectre",
+      "type": "movie",
+      "average_rating": 6.576
+    },
+    {
+      "title": "Pacific Rim",
+      "type": "movie",
+      "average_rating": 6.951
+    },
+    {
+      "title": "Portrait of a Lady on Fire",
+      "type": "movie",
+      "average_rating": 8.085
+    },
+    {
+      "title": "Transformers One",
+      "type": "movie",
+      "average_rating": 7.973
+    },
+    {
+      "title": "28 Days Later",
+      "type": "movie",
+      "average_rating": 7.2
+    },
+    {
+      "title": "Babylon",
+      "type": "movie",
+      "average_rating": 7.335
+    },
+    {
+      "title": "The Flash",
+      "type": "movie",
+      "average_rating": 6.592
+    },
+    {
+      "title": "Crime 101",
+      "type": "movie",
+      "average_rating": 7.021
+    },
+    {
+      "title": "Violent Night",
+      "type": "movie",
+      "average_rating": 7.2
+    },
+    {
+      "title": "Prey",
+      "type": "movie",
+      "average_rating": 7.637
+    },
+    {
+      "title": "Lee Cronin's The Mummy",
+      "type": "movie",
+      "average_rating": 7.791
+    },
+    {
+      "title": "Klaus",
+      "type": "movie",
+      "average_rating": 8.21
+    },
+    {
+      "title": "Kung Fu Panda 4",
+      "type": "movie",
+      "average_rating": 6.974
+    },
+    {
+      "title": "In Time",
+      "type": "movie",
+      "average_rating": 6.97
+    },
+    {
+      "title": "Jurassic World Dominion",
+      "type": "movie",
+      "average_rating": 6.6
+    },
+    {
+      "title": "Frankenstein",
+      "type": "movie",
+      "average_rating": 7.588
+    },
+    {
+      "title": "xXx: Return of Xander Cage",
+      "type": "movie",
+      "average_rating": 6.123
     },
     {
       "title": "Shooter",
@@ -1983,24 +1958,49 @@
       "average_rating": 7.13
     },
     {
-      "title": "Dracula",
+      "title": "Smile",
       "type": "movie",
-      "average_rating": 7.273
+      "average_rating": 6.662
     },
     {
-      "title": "Cars 3",
+      "title": "Star Wars: The Rise of Skywalker",
       "type": "movie",
-      "average_rating": 6.865
+      "average_rating": 6.234
     },
     {
-      "title": "A Bug's Life",
+      "title": "Fantastic Beasts and Where to Find Them",
       "type": "movie",
-      "average_rating": 6.985
+      "average_rating": 7.304
     },
     {
-      "title": "Babylon",
+      "title": "Fantastic Beasts: The Secrets of Dumbledore",
       "type": "movie",
-      "average_rating": 7.334
+      "average_rating": 6.619
+    },
+    {
+      "title": "The Bad Guys",
+      "type": "movie",
+      "average_rating": 7.5
+    },
+    {
+      "title": "The Good Dinosaur",
+      "type": "movie",
+      "average_rating": 6.755
+    },
+    {
+      "title": "Suzume",
+      "type": "movie",
+      "average_rating": 7.892
+    },
+    {
+      "title": "Ralph Breaks the Internet",
+      "type": "movie",
+      "average_rating": 7.1
+    },
+    {
+      "title": "Shrek the Third",
+      "type": "movie",
+      "average_rating": 6.3
     }
   ]
 }
