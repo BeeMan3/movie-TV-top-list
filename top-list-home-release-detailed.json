@@ -1,31 +1,91 @@
 {
-  "last_updated": "2026-12-10T22:45:55.837375",
+  "last_updated": "2026-12-11T23:31:51.123252",
   "total_items": 225,
   "items": [
     {
-      "title": "Clayface",
+      "title": "Bad Day",
       "type": "movie",
-      "average_rating": 7.697
+      "average_rating": 6.804
     },
     {
-      "title": "Signal",
+      "title": "Dexter: Resurrection",
       "type": "series",
-      "average_rating": 8.1
+      "average_rating": 8.54
+    },
+    {
+      "title": "Clayface",
+      "type": "movie",
+      "average_rating": 7.708
+    },
+    {
+      "title": "Tantara",
+      "type": "series",
+      "average_rating": 6.75
     },
     {
       "title": "Wildwood",
       "type": "movie",
-      "average_rating": 8.3
+      "average_rating": 8.273
     },
     {
-      "title": "Maxton Hall – The World Between Us",
+      "title": "Tulsa King",
       "type": "series",
       "average_rating": 8.3
     },
     {
       "title": "How to Rob a Bank",
       "type": "movie",
-      "average_rating": 6.4
+      "average_rating": 6.376
+    },
+    {
+      "title": "Percy Jackson and the Olympians",
+      "type": "series",
+      "average_rating": 7.273
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "type": "movie",
+      "average_rating": 8.428
+    },
+    {
+      "title": "Signal",
+      "type": "series",
+      "average_rating": 8.147
+    },
+    {
+      "title": "The Odyssey",
+      "type": "movie",
+      "average_rating": 8.045
+    },
+    {
+      "title": "The Murder of JonBenét Ramsey",
+      "type": "series",
+      "average_rating": 6.857
+    },
+    {
+      "title": "Proxies",
+      "type": "movie",
+      "average_rating": 8.5
+    },
+    {
+      "title": "Only Murders in the Building",
+      "type": "series",
+      "average_rating": 8.385
+    },
+    {
+      "title": "The Man with the Bag",
+      "type": "movie",
+      "average_rating": 6.529
+    },
+    {
+      "title": "The Body",
+      "type": "series",
+      "average_rating": 8.02
+    },
+    {
+      "title": "Permafrost",
+      "type": "movie",
+      "average_rating": 6.9
     },
     {
       "title": "Sacred Jewel",
@@ -33,164 +93,104 @@
       "average_rating": 6.3
     },
     {
-      "title": "The Man with the Bag",
-      "type": "movie",
-      "average_rating": 6.47
-    },
-    {
-      "title": "The Murder of JonBenét Ramsey",
-      "type": "series",
-      "average_rating": 8.7
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "type": "movie",
-      "average_rating": 8.431
-    },
-    {
-      "title": "Dexter: Resurrection",
-      "type": "series",
-      "average_rating": 8.544
-    },
-    {
-      "title": "The Odyssey",
-      "type": "movie",
-      "average_rating": 8.047
-    },
-    {
-      "title": "Only Murders in the Building",
-      "type": "series",
-      "average_rating": 8.4
-    },
-    {
       "title": "Klara and the Sun",
       "type": "movie",
       "average_rating": 6.0
     },
     {
-      "title": "The Body",
+      "title": "12 12 12",
       "type": "series",
-      "average_rating": 8.0
-    },
-    {
-      "title": "Permafrost",
-      "type": "movie",
-      "average_rating": 6.0
-    },
-    {
-      "title": "Trinity",
-      "type": "series",
-      "average_rating": 6.03
-    },
-    {
-      "title": "You Can See Everything",
-      "type": "movie",
-      "average_rating": 8.319
-    },
-    {
-      "title": "The Lord of the Rings: The Rings of Power",
-      "type": "series",
-      "average_rating": 7.2
+      "average_rating": 6.1
     },
     {
       "title": "Whalefall",
       "type": "movie",
-      "average_rating": 7.191
+      "average_rating": 7.198
     },
     {
-      "title": "Blade Runner 2099",
+      "title": "Maxton Hall – The World Between Us",
       "type": "series",
-      "average_rating": 6.345
-    },
-    {
-      "title": "Scene",
-      "type": "movie",
-      "average_rating": 7.575
-    },
-    {
-      "title": "Tulsa King",
-      "type": "series",
-      "average_rating": 8.322
-    },
-    {
-      "title": "Obsession",
-      "type": "movie",
-      "average_rating": 8.143
-    },
-    {
-      "title": "FROM",
-      "type": "series",
-      "average_rating": 8.486
-    },
-    {
-      "title": "LA BOLA NEGRA",
-      "type": "movie",
-      "average_rating": 7.8
-    },
-    {
-      "title": "The Chosen",
-      "type": "series",
-      "average_rating": 8.9
-    },
-    {
-      "title": "Street Fighter",
-      "type": "movie",
-      "average_rating": 6.5
-    },
-    {
-      "title": "Strike",
-      "type": "series",
-      "average_rating": 7.2
+      "average_rating": 8.3
     },
     {
       "title": "Hope",
       "type": "movie",
-      "average_rating": 7.04
+      "average_rating": 7.052
     },
     {
-      "title": "Gift",
+      "title": "Nocturne",
       "type": "series",
-      "average_rating": 6.0
+      "average_rating": 7.593
     },
     {
-      "title": "The Invite",
+      "title": "You Can See Everything",
       "type": "movie",
-      "average_rating": 7.191
+      "average_rating": 8.3
     },
     {
-      "title": "One Piece",
+      "title": "FROM",
       "type": "series",
-      "average_rating": 8.755
-    },
-    {
-      "title": "In a Holidaze",
-      "type": "movie",
-      "average_rating": 6.304
-    },
-    {
-      "title": "VisionQuest",
-      "type": "series",
-      "average_rating": 8.1
+      "average_rating": 8.485
     },
     {
       "title": "Resident Evil",
       "type": "movie",
-      "average_rating": 7.519
+      "average_rating": 7.52
+    },
+    {
+      "title": "Blade Runner 2099",
+      "type": "series",
+      "average_rating": 6.339
+    },
+    {
+      "title": "Street Fighter",
+      "type": "movie",
+      "average_rating": 6.481
+    },
+    {
+      "title": "The Lord of the Rings: The Rings of Power",
+      "type": "series",
+      "average_rating": 7.223
+    },
+    {
+      "title": "Scene",
+      "type": "movie",
+      "average_rating": 7.61
+    },
+    {
+      "title": "Strike",
+      "type": "series",
+      "average_rating": 7.3
+    },
+    {
+      "title": "Obsession",
+      "type": "movie",
+      "average_rating": 8.142
+    },
+    {
+      "title": "Yellowjackets",
+      "type": "series",
+      "average_rating": 7.431
+    },
+    {
+      "title": "LA BOLA NEGRA",
+      "type": "movie",
+      "average_rating": 7.793
     },
     {
       "title": "One Piece",
       "type": "series",
-      "average_rating": 8.755
+      "average_rating": 8.8
     },
     {
-      "title": "My Crazy Feminist Girlfriend",
+      "title": "The Dog Stars",
       "type": "movie",
-      "average_rating": 6.2
+      "average_rating": 7.14
     },
     {
-      "title": "Gift",
+      "title": "Yellowjackets",
       "type": "series",
-      "average_rating": 6.0
+      "average_rating": 7.431
     },
     {
       "title": "Diary of a Wimpy Kid Christmas: The Getaway",
@@ -203,159 +203,79 @@
       "average_rating": 7.232
     },
     {
-      "title": "Project Hail Mary",
+      "title": "In Waves",
       "type": "movie",
-      "average_rating": 8.604
+      "average_rating": 7.3
     },
     {
-      "title": "12 12 12",
+      "title": "The Simpsons",
       "type": "series",
-      "average_rating": 6.14
-    },
-    {
-      "title": "Breeder",
-      "type": "movie",
-      "average_rating": 7.07
-    },
-    {
-      "title": "Bad Monkey",
-      "type": "series",
-      "average_rating": 7.2
-    },
-    {
-      "title": "The Dog Stars",
-      "type": "movie",
-      "average_rating": 7.151
-    },
-    {
-      "title": "MobLand",
-      "type": "series",
-      "average_rating": 8.677
+      "average_rating": 8.031
     },
     {
       "title": "Possible Love",
       "type": "movie",
-      "average_rating": 7.245
-    },
-    {
-      "title": "VisionQuest",
-      "type": "series",
-      "average_rating": 8.1
-    },
-    {
-      "title": "Toy Story 5",
-      "type": "movie",
-      "average_rating": 8.22
-    },
-    {
-      "title": "Percy Jackson and the Olympians",
-      "type": "series",
-      "average_rating": 7.3
-    },
-    {
-      "title": "Clashing Through the Snow",
-      "type": "movie",
-      "average_rating": 6.203
+      "average_rating": 7.25
     },
     {
       "title": "Black Clover",
       "type": "series",
-      "average_rating": 8.5
-    },
-    {
-      "title": "Fall 2: Deadpoint",
-      "type": "movie",
-      "average_rating": 7.165
-    },
-    {
-      "title": "Nocturne",
-      "type": "series",
-      "average_rating": 7.53
-    },
-    {
-      "title": "Backrooms",
-      "type": "movie",
-      "average_rating": 6.978
-    },
-    {
-      "title": "Bleach",
-      "type": "series",
-      "average_rating": 8.346
-    },
-    {
-      "title": "Practical Magic 2",
-      "type": "movie",
-      "average_rating": 7.158
-    },
-    {
-      "title": "Family Guy",
-      "type": "series",
-      "average_rating": 7.419
-    },
-    {
-      "title": "Steps",
-      "type": "movie",
-      "average_rating": 7.374
-    },
-    {
-      "title": "Yunchu's Vengeance",
-      "type": "series",
-      "average_rating": 7.0
+      "average_rating": 8.534
     },
     {
       "title": "NAZA",
       "type": "movie",
-      "average_rating": 8.073
+      "average_rating": 8.109
     },
     {
-      "title": "A Knight of the Seven Kingdoms",
+      "title": "The Apothecary Diaries",
       "type": "series",
-      "average_rating": 8.4
+      "average_rating": 8.7
     },
     {
-      "title": "Wicker",
+      "title": "The Invite",
       "type": "movie",
-      "average_rating": 7.6
+      "average_rating": 7.192
     },
     {
-      "title": "JoJo's Bizarre Adventure",
+      "title": "The Chosen",
       "type": "series",
-      "average_rating": 8.5
+      "average_rating": 8.9
     },
     {
-      "title": "Drummer Boy",
+      "title": "NAZA",
       "type": "movie",
-      "average_rating": 8.233
+      "average_rating": 8.109
     },
     {
-      "title": "South Park",
+      "title": "Gift",
       "type": "series",
-      "average_rating": 8.333
+      "average_rating": 6.0
     },
     {
-      "title": "Coyote vs. Acme",
+      "title": "Toy Story 5",
       "type": "movie",
-      "average_rating": 8.1
+      "average_rating": 8.218
     },
     {
-      "title": "The Gilded Age",
+      "title": "Scrubs",
       "type": "series",
-      "average_rating": 7.7
+      "average_rating": 7.682
     },
     {
-      "title": "Fjord",
+      "title": "Steps",
       "type": "movie",
-      "average_rating": 7.31
+      "average_rating": 7.372
     },
     {
-      "title": "Lupin",
+      "title": "Bad Monkey",
       "type": "series",
-      "average_rating": 7.681
+      "average_rating": 7.185
     },
     {
-      "title": "Primetime",
+      "title": "Breeder",
       "type": "movie",
-      "average_rating": 6.672
+      "average_rating": 7.085
     },
     {
       "title": "100 Days of Deception",
@@ -363,89 +283,49 @@
       "average_rating": 8.756
     },
     {
-      "title": "Fraggle Rock: A Holiday Gift",
-      "type": "movie",
-      "average_rating": 6.4
-    },
-    {
-      "title": "Fool Night",
-      "type": "series",
-      "average_rating": 8.415
-    },
-    {
-      "title": "The Mosquito Bowl",
-      "type": "movie",
-      "average_rating": 7.406
-    },
-    {
-      "title": "The Apothecary Diaries",
-      "type": "series",
-      "average_rating": 8.671
-    },
-    {
-      "title": "Heart of the Beast",
-      "type": "movie",
-      "average_rating": 7.919
-    },
-    {
-      "title": "Marshals",
-      "type": "series",
-      "average_rating": 7.975
-    },
-    {
-      "title": "The Drama",
-      "type": "movie",
-      "average_rating": 6.91
-    },
-    {
-      "title": "The Perfect Lie",
-      "type": "series",
-      "average_rating": 7.8
-    },
-    {
-      "title": "Secrets",
-      "type": "movie",
-      "average_rating": 6.4
-    },
-    {
-      "title": "Dragon Ball Super: Beerus",
-      "type": "series",
-      "average_rating": 9.607
-    },
-    {
-      "title": "Disclosure Day",
-      "type": "movie",
-      "average_rating": 7.391
-    },
-    {
-      "title": "Fool in Love",
-      "type": "series",
-      "average_rating": 9.7
-    },
-    {
-      "title": "Sense and Sensibility",
+      "title": "Practical Magic 2",
       "type": "movie",
       "average_rating": 7.2
     },
     {
-      "title": "SpongeBob SquarePants",
+      "title": "Ghosts",
       "type": "series",
-      "average_rating": 7.721
+      "average_rating": 8.1
     },
     {
-      "title": "Verity",
+      "title": "In a Holidaze",
       "type": "movie",
-      "average_rating": 6.94
+      "average_rating": 6.323
     },
     {
-      "title": "The Ramparts of Ice",
+      "title": "Dao of the Bizarre Immortal",
       "type": "series",
-      "average_rating": 8.702
+      "average_rating": 8.7
     },
     {
-      "title": "Way of the Warrior Kid",
+      "title": "Coyote vs. Acme",
       "type": "movie",
-      "average_rating": 7.782
+      "average_rating": 8.1
+    },
+    {
+      "title": "The Riot",
+      "type": "series",
+      "average_rating": 7.0
+    },
+    {
+      "title": "Heart of the Beast",
+      "type": "movie",
+      "average_rating": 7.925
+    },
+    {
+      "title": "South Park",
+      "type": "series",
+      "average_rating": 8.332
+    },
+    {
+      "title": "Backrooms",
+      "type": "movie",
+      "average_rating": 6.977
     },
     {
       "title": "Natural High",
@@ -453,64 +333,234 @@
       "average_rating": 6.7
     },
     {
-      "title": "The Hunchback, Soul of Paris",
+      "title": "Other Mommy",
       "type": "movie",
       "average_rating": 6.6
     },
     {
-      "title": "Reacher",
+      "title": "Yunchu's Vengeance",
       "type": "series",
-      "average_rating": 8.125
+      "average_rating": 7.6
     },
     {
-      "title": "Man of War",
+      "title": "My Crazy Feminist Girlfriend",
       "type": "movie",
-      "average_rating": 6.6
+      "average_rating": 6.5
     },
     {
-      "title": "The Rules",
+      "title": "MobLand",
+      "type": "series",
+      "average_rating": 8.678
+    },
+    {
+      "title": "Drummer Boy",
+      "type": "movie",
+      "average_rating": 8.2
+    },
+    {
+      "title": "Marshals",
+      "type": "series",
+      "average_rating": 7.979
+    },
+    {
+      "title": "My Crazy Feminist Girlfriend",
+      "type": "movie",
+      "average_rating": 6.5
+    },
+    {
+      "title": "I Miss You",
       "type": "series",
       "average_rating": 9.0
     },
     {
+      "title": "Drummer Boy",
+      "type": "movie",
+      "average_rating": 8.2
+    },
+    {
+      "title": "The Rules",
+      "type": "series",
+      "average_rating": 8.9
+    },
+    {
+      "title": "Fall 2: Deadpoint",
+      "type": "movie",
+      "average_rating": 7.167
+    },
+    {
+      "title": "Family Guy",
+      "type": "series",
+      "average_rating": 7.4
+    },
+    {
+      "title": "Primetime",
+      "type": "movie",
+      "average_rating": 6.671
+    },
+    {
+      "title": "Fool Night",
+      "type": "series",
+      "average_rating": 8.4
+    },
+    {
+      "title": "Way of the Warrior Kid",
+      "type": "movie",
+      "average_rating": 7.808
+    },
+    {
+      "title": "Bleach",
+      "type": "series",
+      "average_rating": 8.346
+    },
+    {
+      "title": "Fraggle Rock: A Holiday Gift",
+      "type": "movie",
+      "average_rating": 7.1
+    },
+    {
+      "title": "JoJo's Bizarre Adventure",
+      "type": "series",
+      "average_rating": 8.542
+    },
+    {
+      "title": "Sense and Sensibility",
+      "type": "movie",
+      "average_rating": 7.194
+    },
+    {
+      "title": "The Gilded Age",
+      "type": "series",
+      "average_rating": 7.733
+    },
+    {
+      "title": "The Mosquito Bowl",
+      "type": "movie",
+      "average_rating": 7.4
+    },
+    {
+      "title": "SpongeBob SquarePants",
+      "type": "series",
+      "average_rating": 7.7
+    },
+    {
       "title": "The Social Reckoning",
       "type": "movie",
-      "average_rating": 6.782
+      "average_rating": 6.789
     },
     {
-      "title": "House of the Dragon",
+      "title": "The Melody of Love",
       "type": "series",
-      "average_rating": 8.372
-    },
-    {
-      "title": "Other Mommy",
-      "type": "movie",
-      "average_rating": 6.59
-    },
-    {
-      "title": "All the Love Our Hearts Carry",
-      "type": "series",
-      "average_rating": 9.1
-    },
-    {
-      "title": "Guarding Stars",
-      "type": "movie",
-      "average_rating": 6.731
-    },
-    {
-      "title": "Yellowjackets",
-      "type": "series",
-      "average_rating": 7.429
+      "average_rating": 6.0
     },
     {
       "title": "Moana",
       "type": "movie",
-      "average_rating": 7.403
+      "average_rating": 7.402
     },
     {
-      "title": "The Hunting Wives",
+      "title": "Cyberpunk: Edgerunners",
       "type": "series",
-      "average_rating": 6.9
+      "average_rating": 8.498
+    },
+    {
+      "title": "Fjord",
+      "type": "movie",
+      "average_rating": 7.293
+    },
+    {
+      "title": "The Remarried Empress",
+      "type": "series",
+      "average_rating": 8.8
+    },
+    {
+      "title": "Secrets",
+      "type": "movie",
+      "average_rating": 7.2
+    },
+    {
+      "title": "Who the Hell Is Hamish?",
+      "type": "series",
+      "average_rating": 7.75
+    },
+    {
+      "title": "Mutiny",
+      "type": "movie",
+      "average_rating": 7.532
+    },
+    {
+      "title": "Merry Berry Love",
+      "type": "series",
+      "average_rating": 7.1
+    },
+    {
+      "title": "Runner",
+      "type": "movie",
+      "average_rating": 8.1
+    },
+    {
+      "title": "Dragon Ball Super: Beerus",
+      "type": "series",
+      "average_rating": 9.608
+    },
+    {
+      "title": "Man of War",
+      "type": "movie",
+      "average_rating": 6.481
+    },
+    {
+      "title": "Futurama",
+      "type": "series",
+      "average_rating": 8.4
+    },
+    {
+      "title": "Runner",
+      "type": "movie",
+      "average_rating": 8.1
+    },
+    {
+      "title": "All the Love Our Hearts Carry",
+      "type": "series",
+      "average_rating": 9.143
+    },
+    {
+      "title": "Man of War",
+      "type": "movie",
+      "average_rating": 6.481
+    },
+    {
+      "title": "A Record of a Mortal's Journey to Immortality",
+      "type": "series",
+      "average_rating": 8.542
+    },
+    {
+      "title": "Michael",
+      "type": "movie",
+      "average_rating": 8.544
+    },
+    {
+      "title": "Law & Order: Special Victims Unit",
+      "type": "series",
+      "average_rating": 7.959
+    },
+    {
+      "title": "Thunderbolts*",
+      "type": "movie",
+      "average_rating": 7.283
+    },
+    {
+      "title": "A Record of a Mortal's Journey to Immortality",
+      "type": "series",
+      "average_rating": 8.542
+    },
+    {
+      "title": "The Hunchback, Soul of Paris",
+      "type": "movie",
+      "average_rating": 6.661
+    },
+    {
+      "title": "The Rookie",
+      "type": "series",
+      "average_rating": 8.527
     },
     {
       "title": "Drishyam: The Conclusion",
@@ -518,14 +568,74 @@
       "average_rating": 7.8
     },
     {
-      "title": "Stranger Things",
+      "title": "Silo",
       "type": "series",
-      "average_rating": 8.537
+      "average_rating": 8.231
     },
     {
-      "title": "Forgotten Island",
+      "title": "Pressure",
       "type": "movie",
+      "average_rating": 7.64
+    },
+    {
+      "title": "The Perfect Lie",
+      "type": "series",
+      "average_rating": 7.8
+    },
+    {
+      "title": "The Drama",
+      "type": "movie",
+      "average_rating": 6.91
+    },
+    {
+      "title": "A Knight of the Seven Kingdoms",
+      "type": "series",
+      "average_rating": 8.4
+    },
+    {
+      "title": "Disclosure Day",
+      "type": "movie",
+      "average_rating": 7.388
+    },
+    {
+      "title": "Lupin",
+      "type": "series",
+      "average_rating": 7.68
+    },
+    {
+      "title": "The Fantastic 4: First Steps",
+      "type": "movie",
+      "average_rating": 6.9
+    },
+    {
+      "title": "The December Breeze",
+      "type": "series",
       "average_rating": 8.0
+    },
+    {
+      "title": "The End of Oak Street",
+      "type": "movie",
+      "average_rating": 6.946
+    },
+    {
+      "title": "Georgie & Mandy's First Marriage",
+      "type": "series",
+      "average_rating": 7.997
+    },
+    {
+      "title": "Guarding Stars",
+      "type": "movie",
+      "average_rating": 6.7
+    },
+    {
+      "title": "Overgeared",
+      "type": "series",
+      "average_rating": 7.921
+    },
+    {
+      "title": "Teenage Sex and Death at Camp Miasma",
+      "type": "movie",
+      "average_rating": 6.152
     },
     {
       "title": "Clandestine Mission",
@@ -538,234 +648,19 @@
       "average_rating": 6.9
     },
     {
-      "title": "Panchayat",
+      "title": "Tracker",
       "type": "series",
-      "average_rating": 8.2
+      "average_rating": 7.6
     },
     {
-      "title": "The End of Oak Street",
+      "title": "Insidious: Out of the Further",
       "type": "movie",
-      "average_rating": 6.949
+      "average_rating": 7.6
     },
     {
-      "title": "Panchayat",
+      "title": "The Hunting Wives",
       "type": "series",
-      "average_rating": 8.2
-    },
-    {
-      "title": "Michael",
-      "type": "movie",
-      "average_rating": 8.551
-    },
-    {
-      "title": "The December Breeze",
-      "type": "series",
-      "average_rating": 8.0
-    },
-    {
-      "title": "The Designer",
-      "type": "movie",
-      "average_rating": 7.214
-    },
-    {
-      "title": "NCIS: New York",
-      "type": "series",
-      "average_rating": 6.167
-    },
-    {
-      "title": "Thunderbolts*",
-      "type": "movie",
-      "average_rating": 7.284
-    },
-    {
-      "title": "Stranger Things",
-      "type": "series",
-      "average_rating": 8.537
-    },
-    {
-      "title": "Mutiny",
-      "type": "movie",
-      "average_rating": 7.536
-    },
-    {
-      "title": "Black Doves",
-      "type": "series",
-      "average_rating": 7.066
-    },
-    {
-      "title": "De Gaulle: Résistance",
-      "type": "movie",
-      "average_rating": 7.83
-    },
-    {
-      "title": "Eternally Yours",
-      "type": "series",
-      "average_rating": 8.0
-    },
-    {
-      "title": "Buddy",
-      "type": "movie",
-      "average_rating": 6.7
-    },
-    {
-      "title": "Tantara",
-      "type": "series",
-      "average_rating": 10.0
-    },
-    {
-      "title": "Superman",
-      "type": "movie",
-      "average_rating": 7.309
-    },
-    {
-      "title": "Re:ZERO -Starting Life in Another World-",
-      "type": "series",
-      "average_rating": 8.111
-    },
-    {
-      "title": "The Night Driver",
-      "type": "movie",
-      "average_rating": 7.813
-    },
-    {
-      "title": "Blue Planet III",
-      "type": "series",
-      "average_rating": 9.2
-    },
-    {
-      "title": "Runner",
-      "type": "movie",
-      "average_rating": 8.078
-    },
-    {
-      "title": "American Horror Story",
-      "type": "series",
-      "average_rating": 8.072
-    },
-    {
-      "title": "Avatar Aang: The Last Airbender",
-      "type": "movie",
-      "average_rating": 8.922
-    },
-    {
-      "title": "The Melody of Love",
-      "type": "series",
-      "average_rating": 6.0
-    },
-    {
-      "title": "Supergirl",
-      "type": "movie",
-      "average_rating": 6.619
-    },
-    {
-      "title": "Chicago P.D.",
-      "type": "series",
-      "average_rating": 8.418
-    },
-    {
-      "title": "Merry Christmas Aubrey Flint",
-      "type": "movie",
-      "average_rating": 7.0
-    },
-    {
-      "title": "The Pitt",
-      "type": "series",
-      "average_rating": 8.717
-    },
-    {
-      "title": "Holiday Ever After: A Disney World Wish Come True",
-      "type": "movie",
-      "average_rating": 7.4
-    },
-    {
-      "title": "Merry Berry Love",
-      "type": "series",
-      "average_rating": 7.0
-    },
-    {
-      "title": "Madden",
-      "type": "movie",
-      "average_rating": 6.652
-    },
-    {
-      "title": "Ranma1/2",
-      "type": "series",
-      "average_rating": 8.1
-    },
-    {
-      "title": "Avatar: Fire and Ash",
-      "type": "movie",
-      "average_rating": 7.634
-    },
-    {
-      "title": "Doctor X: Mafia in White",
-      "type": "series",
-      "average_rating": 8.484
-    },
-    {
-      "title": "The Mandalorian and Grogu",
-      "type": "movie",
-      "average_rating": 7.423
-    },
-    {
-      "title": "The Remarried Empress",
-      "type": "series",
-      "average_rating": 8.784
-    },
-    {
-      "title": "Minions & Monsters",
-      "type": "movie",
-      "average_rating": 7.5
-    },
-    {
-      "title": "Sweetpea",
-      "type": "series",
-      "average_rating": 7.5
-    },
-    {
-      "title": "Tony",
-      "type": "movie",
-      "average_rating": 7.159
-    },
-    {
-      "title": "The Institute",
-      "type": "series",
-      "average_rating": 7.5
-    },
-    {
-      "title": "Avatar Aang: The Last Airbender",
-      "type": "movie",
-      "average_rating": 8.922
-    },
-    {
-      "title": "The Story Untold",
-      "type": "series",
-      "average_rating": 9.2
-    },
-    {
-      "title": "Supergirl",
-      "type": "movie",
-      "average_rating": 6.619
-    },
-    {
-      "title": "Stick",
-      "type": "series",
-      "average_rating": 7.347
-    },
-    {
-      "title": "Teenage Sex and Death at Camp Miasma",
-      "type": "movie",
-      "average_rating": 6.143
-    },
-    {
-      "title": "I Love Boosters",
-      "type": "movie",
-      "average_rating": 6.37
-    },
-    {
-      "title": "The Devil Wears Prada 2",
-      "type": "movie",
-      "average_rating": 6.994
+      "average_rating": 6.9
     },
     {
       "title": "The Super Mario Galaxy Movie",
@@ -773,144 +668,59 @@
       "average_rating": 8.153
     },
     {
-      "title": "De Gaulle: Liberté",
-      "type": "movie",
-      "average_rating": 7.888
+      "title": "NCIS",
+      "type": "series",
+      "average_rating": 7.601
     },
     {
-      "title": "PAW Patrol: The Dino Movie",
+      "title": "Avatar: Fire and Ash",
       "type": "movie",
-      "average_rating": 8.161
+      "average_rating": 7.629
     },
     {
-      "title": "Hoppers",
-      "type": "movie",
-      "average_rating": 8.1
+      "title": "Panchayat",
+      "type": "series",
+      "average_rating": 8.2
     },
     {
-      "title": "F1",
+      "title": "Holiday Ever After: A Disney World Wish Come True",
       "type": "movie",
-      "average_rating": 7.834
+      "average_rating": 7.382
     },
     {
-      "title": "Marcos: Another World Is Possible",
-      "type": "movie",
-      "average_rating": 8.4
+      "title": "Hate Me Love Me",
+      "type": "series",
+      "average_rating": 9.0
     },
     {
-      "title": "Sonic the Hedgehog 3",
+      "title": "Minions & Monsters",
       "type": "movie",
-      "average_rating": 7.6
+      "average_rating": 7.508
     },
     {
-      "title": "The Housemaid",
-      "type": "movie",
-      "average_rating": 7.221
+      "title": "Re:ZERO -Starting Life in Another World-",
+      "type": "series",
+      "average_rating": 8.111
     },
     {
-      "title": "Motor City",
+      "title": "Avatar: Fire and Ash",
       "type": "movie",
-      "average_rating": 6.403
+      "average_rating": 7.629
     },
     {
-      "title": "Nosferatu",
-      "type": "movie",
-      "average_rating": 6.74
+      "title": "Amazing Night",
+      "type": "series",
+      "average_rating": 6.1
     },
     {
-      "title": "Frankenstein",
+      "title": "Holiday Ever After: A Disney World Wish Come True",
       "type": "movie",
-      "average_rating": 7.588
+      "average_rating": 7.382
     },
     {
-      "title": "Unholy Night",
-      "type": "movie",
-      "average_rating": 6.0
-    },
-    {
-      "title": "Snoopy Presents: 12 Days of Snoopy",
-      "type": "movie",
-      "average_rating": 7.872
-    },
-    {
-      "title": "Scream 7",
-      "type": "movie",
-      "average_rating": 6.198
-    },
-    {
-      "title": "Perfect Liars",
-      "type": "movie",
-      "average_rating": 6.878
-    },
-    {
-      "title": "The Whisper Man",
-      "type": "movie",
-      "average_rating": 6.757
-    },
-    {
-      "title": "Daniel and the Fiery Furnace",
-      "type": "movie",
-      "average_rating": 6.7
-    },
-    {
-      "title": "The Housemaid",
-      "type": "movie",
-      "average_rating": 7.221
-    },
-    {
-      "title": "Tuner",
-      "type": "movie",
-      "average_rating": 7.532
-    },
-    {
-      "title": "Lockbox",
-      "type": "movie",
-      "average_rating": 6.3
-    },
-    {
-      "title": "How to Train Your Dragon",
-      "type": "movie",
-      "average_rating": 7.9
-    },
-    {
-      "title": "Zootopia 2",
-      "type": "movie",
-      "average_rating": 7.657
-    },
-    {
-      "title": "PAW Patrol: The Dino Movie",
-      "type": "movie",
-      "average_rating": 8.161
-    },
-    {
-      "title": "The Christmas Switch",
-      "type": "movie",
-      "average_rating": 6.462
-    },
-    {
-      "title": "A Talent for Murder",
-      "type": "movie",
-      "average_rating": 7.2
-    },
-    {
-      "title": "Crawlers",
-      "type": "movie",
-      "average_rating": 6.128
-    },
-    {
-      "title": "By Any Means",
-      "type": "movie",
-      "average_rating": 6.842
-    },
-    {
-      "title": "Batman: Knightfall Part 1: Knightfall",
-      "type": "movie",
-      "average_rating": 9.1
-    },
-    {
-      "title": "The Samurai and the Prisoner",
-      "type": "movie",
-      "average_rating": 7.522
+      "title": "The Pitt",
+      "type": "series",
+      "average_rating": 8.71
     },
     {
       "title": "Mortal Kombat II",
@@ -918,24 +728,74 @@
       "average_rating": 7.696
     },
     {
-      "title": "Marty Supreme",
-      "type": "movie",
-      "average_rating": 7.352
+      "title": "Firefly Wedding",
+      "type": "series",
+      "average_rating": 8.829
     },
     {
-      "title": "A Talent for Murder",
+      "title": "Sinners",
       "type": "movie",
-      "average_rating": 7.2
+      "average_rating": 7.523
     },
     {
-      "title": "Crawlers",
-      "type": "movie",
-      "average_rating": 6.128
+      "title": "Rick and Morty",
+      "type": "series",
+      "average_rating": 8.677
     },
     {
-      "title": "Never Surrender",
+      "title": "Hoppers",
       "type": "movie",
-      "average_rating": 6.904
+      "average_rating": 8.094
+    },
+    {
+      "title": "Grey's Anatomy",
+      "type": "series",
+      "average_rating": 8.2
+    },
+    {
+      "title": "The Mandalorian and Grogu",
+      "type": "movie",
+      "average_rating": 7.421
+    },
+    {
+      "title": "The Night Driver",
+      "type": "movie",
+      "average_rating": 7.661
+    },
+    {
+      "title": "Batman: Knightfall Part 1: Knightfall",
+      "type": "movie",
+      "average_rating": 9.028
+    },
+    {
+      "title": "Sonic the Hedgehog 3",
+      "type": "movie",
+      "average_rating": 7.588
+    },
+    {
+      "title": "Legend of the White Dragon",
+      "type": "movie",
+      "average_rating": 6.763
+    },
+    {
+      "title": "The Designer",
+      "type": "movie",
+      "average_rating": 6.813
+    },
+    {
+      "title": "In the Grey",
+      "type": "movie",
+      "average_rating": 7.5
+    },
+    {
+      "title": "Sonic the Hedgehog 3",
+      "type": "movie",
+      "average_rating": 7.588
+    },
+    {
+      "title": "De Gaulle: Liberté",
+      "type": "movie",
+      "average_rating": 7.888
     },
     {
       "title": "By Any Means",
@@ -943,154 +803,94 @@
       "average_rating": 6.842
     },
     {
-      "title": "Batman: Knightfall Part 1: Knightfall",
-      "type": "movie",
-      "average_rating": 9.1
-    },
-    {
-      "title": "The Samurai and the Prisoner",
-      "type": "movie",
-      "average_rating": 7.522
-    },
-    {
-      "title": "A Dog's Perfect Christmas",
-      "type": "movie",
-      "average_rating": 6.996
-    },
-    {
-      "title": "The Punisher: One Last Kill",
-      "type": "movie",
-      "average_rating": 8.213
-    },
-    {
-      "title": "In the Grey",
-      "type": "movie",
-      "average_rating": 7.486
-    },
-    {
       "title": "Shaun the Sheep: The Beast of Mossy Bottom",
       "type": "movie",
       "average_rating": 7.246
     },
     {
-      "title": "The Death of Robin Hood",
+      "title": "The Christmas Switch",
       "type": "movie",
-      "average_rating": 6.649
+      "average_rating": 6.431
     },
     {
-      "title": "Jailer 2",
+      "title": "Leviticus",
       "type": "movie",
-      "average_rating": 7.489
+      "average_rating": 6.8
     },
     {
-      "title": "War Machine",
+      "title": "A Talent for Murder",
       "type": "movie",
-      "average_rating": 7.491
+      "average_rating": 7.2
     },
     {
-      "title": "28 Years Later",
-      "type": "movie",
-      "average_rating": 6.594
-    },
-    {
-      "title": "Your Mother Your Mother Your Mother",
-      "type": "movie",
-      "average_rating": 6.6
-    },
-    {
-      "title": "The Sheep Detectives",
-      "type": "movie",
-      "average_rating": 7.85
-    },
-    {
-      "title": "Apocalypse Z: New World",
-      "type": "movie",
-      "average_rating": 6.153
-    },
-    {
-      "title": "Mickey's Home Alone",
-      "type": "movie",
-      "average_rating": 7.719
-    },
-    {
-      "title": "28 Years Later: The Bone Temple",
-      "type": "movie",
-      "average_rating": 7.072
-    },
-    {
-      "title": "Mayday",
-      "type": "movie",
-      "average_rating": 7.769
-    },
-    {
-      "title": "Legend of the White Dragon",
-      "type": "movie",
-      "average_rating": 6.7
-    },
-    {
-      "title": "Citizen Vigilante",
-      "type": "movie",
-      "average_rating": 6.4
-    },
-    {
-      "title": "Dorothy",
-      "type": "movie",
-      "average_rating": 8.071
-    },
-    {
-      "title": "Deep Water",
-      "type": "movie",
-      "average_rating": 7.321
-    },
-    {
-      "title": "One Night Only",
+      "title": "Bouma",
       "type": "movie",
       "average_rating": 6.5
     },
     {
-      "title": "Heartland",
+      "title": "The Uprising",
       "type": "movie",
-      "average_rating": 6.2
+      "average_rating": 7.62
     },
     {
-      "title": "Family Guy The Peter Clause",
+      "title": "Zootopia 2",
       "type": "movie",
-      "average_rating": 8.1
-    },
-    {
-      "title": "Dune",
-      "type": "movie",
-      "average_rating": 7.789
-    },
-    {
-      "title": "Gentle Monster",
-      "type": "movie",
-      "average_rating": 6.735
-    },
-    {
-      "title": "28 Years Later: The Bone Temple",
-      "type": "movie",
-      "average_rating": 7.072
-    },
-    {
-      "title": "The Weight",
-      "type": "movie",
-      "average_rating": 6.988
+      "average_rating": 7.654
     },
     {
       "title": "Masters of the Universe",
       "type": "movie",
-      "average_rating": 7.056
+      "average_rating": 7.054
     },
     {
-      "title": "KPop Demon Hunters",
+      "title": "The Devil Wears Prada 2",
       "type": "movie",
-      "average_rating": 7.949
+      "average_rating": 6.991
     },
     {
-      "title": "Love of Your Life",
+      "title": "Superman",
       "type": "movie",
-      "average_rating": 6.7
+      "average_rating": 7.309
+    },
+    {
+      "title": "Avatar Aang: The Last Airbender",
+      "type": "movie",
+      "average_rating": 8.91
+    },
+    {
+      "title": "Unholy Night",
+      "type": "movie",
+      "average_rating": 6.0
+    },
+    {
+      "title": "Merry Christmas Aubrey Flint",
+      "type": "movie",
+      "average_rating": 6.0
+    },
+    {
+      "title": "PAW Patrol: The Dino Movie",
+      "type": "movie",
+      "average_rating": 8.161
+    },
+    {
+      "title": "Merry Christmas Aubrey Flint",
+      "type": "movie",
+      "average_rating": 6.0
+    },
+    {
+      "title": "PAW Patrol: The Dino Movie",
+      "type": "movie",
+      "average_rating": 8.161
+    },
+    {
+      "title": "Madden",
+      "type": "movie",
+      "average_rating": 6.643
+    },
+    {
+      "title": "Scream 7",
+      "type": "movie",
+      "average_rating": 6.199
     },
     {
       "title": "Spa Weekend",
@@ -1098,34 +898,234 @@
       "average_rating": 6.6
     },
     {
-      "title": "Weapons",
+      "title": "The Child",
       "type": "movie",
-      "average_rating": 7.246
+      "average_rating": 7.6
     },
     {
-      "title": "418",
+      "title": "Frankenstein",
       "type": "movie",
-      "average_rating": 6.227
+      "average_rating": 7.587
     },
     {
-      "title": "418",
+      "title": "Snoopy Presents: 12 Days of Snoopy",
       "type": "movie",
-      "average_rating": 6.227
+      "average_rating": 7.898
     },
     {
-      "title": "Nuremberg",
+      "title": "Evil Dead Burn",
       "type": "movie",
-      "average_rating": 7.575
+      "average_rating": 7.529
     },
     {
-      "title": "Avengers: Endgame",
+      "title": "28 Years Later: The Bone Temple",
       "type": "movie",
-      "average_rating": 8.247
+      "average_rating": 7.072
     },
     {
-      "title": "How to Make a Killing",
+      "title": "Marty Supreme",
       "type": "movie",
-      "average_rating": 6.8
+      "average_rating": 7.35
+    },
+    {
+      "title": "F1",
+      "type": "movie",
+      "average_rating": 7.833
+    },
+    {
+      "title": "Normal",
+      "type": "movie",
+      "average_rating": 7.163
+    },
+    {
+      "title": "Supergirl",
+      "type": "movie",
+      "average_rating": 6.618
+    },
+    {
+      "title": "Tuner",
+      "type": "movie",
+      "average_rating": 7.531
+    },
+    {
+      "title": "Your Mother Your Mother Your Mother",
+      "type": "movie",
+      "average_rating": 6.568
+    },
+    {
+      "title": "Jailer 2",
+      "type": "movie",
+      "average_rating": 7.489
+    },
+    {
+      "title": "Scary Movie",
+      "type": "movie",
+      "average_rating": 6.3
+    },
+    {
+      "title": "The Housemaid",
+      "type": "movie",
+      "average_rating": 7.222
+    },
+    {
+      "title": "Family Guy The Peter Clause",
+      "type": "movie",
+      "average_rating": 8.1
+    },
+    {
+      "title": "Apocalypse Z: New World",
+      "type": "movie",
+      "average_rating": 6.1
+    },
+    {
+      "title": "Lockbox",
+      "type": "movie",
+      "average_rating": 6.3
+    },
+    {
+      "title": "Gentle Monster",
+      "type": "movie",
+      "average_rating": 6.735
+    },
+    {
+      "title": "The Runner",
+      "type": "movie",
+      "average_rating": 6.61
+    },
+    {
+      "title": "Last Meal",
+      "type": "movie",
+      "average_rating": 7.9
+    },
+    {
+      "title": "The Snowflake Effect",
+      "type": "movie",
+      "average_rating": 8.5
+    },
+    {
+      "title": "Shelter",
+      "type": "movie",
+      "average_rating": 7.662
+    },
+    {
+      "title": "Marcos: Another World Is Possible",
+      "type": "movie",
+      "average_rating": 8.7
+    },
+    {
+      "title": "The Punisher: One Last Kill",
+      "type": "movie",
+      "average_rating": 8.212
+    },
+    {
+      "title": "Allen",
+      "type": "movie",
+      "average_rating": 6.407
+    },
+    {
+      "title": "the eternal sunshine diaries: the making of the tour",
+      "type": "movie",
+      "average_rating": 10.0
+    },
+    {
+      "title": "How to Train Your Dragon",
+      "type": "movie",
+      "average_rating": 7.915
+    },
+    {
+      "title": "Dune",
+      "type": "movie",
+      "average_rating": 7.8
+    },
+    {
+      "title": "How to Train Your Dragon",
+      "type": "movie",
+      "average_rating": 7.915
+    },
+    {
+      "title": "Dune",
+      "type": "movie",
+      "average_rating": 7.8
+    },
+    {
+      "title": "Nosferatu",
+      "type": "movie",
+      "average_rating": 6.741
+    },
+    {
+      "title": "Hamnet",
+      "type": "movie",
+      "average_rating": 7.7
+    },
+    {
+      "title": "The Samurai and the Prisoner",
+      "type": "movie",
+      "average_rating": 7.54
+    },
+    {
+      "title": "The Furious",
+      "type": "movie",
+      "average_rating": 8.183
+    },
+    {
+      "title": "The Sheep Detectives",
+      "type": "movie",
+      "average_rating": 7.846
+    },
+    {
+      "title": "Swapped",
+      "type": "movie",
+      "average_rating": 8.8
+    },
+    {
+      "title": "Mickey's Home Alone",
+      "type": "movie",
+      "average_rating": 7.5
+    },
+    {
+      "title": "Matchbox the Movie",
+      "type": "movie",
+      "average_rating": 7.423
+    },
+    {
+      "title": "No Other Choice",
+      "type": "movie",
+      "average_rating": 7.506
+    },
+    {
+      "title": "The Christmas Ornament Library",
+      "type": "movie",
+      "average_rating": 7.0
+    },
+    {
+      "title": "No Other Choice",
+      "type": "movie",
+      "average_rating": 7.504
+    },
+    {
+      "title": "The Christmas Ornament Library",
+      "type": "movie",
+      "average_rating": 7.0
+    },
+    {
+      "title": "Never Surrender",
+      "type": "movie",
+      "average_rating": 6.905
+    },
+    {
+      "title": "Jão: Tales from the Void",
+      "type": "movie",
+      "average_rating": 10.0
+    },
+    {
+      "title": "Mayday",
+      "type": "movie",
+      "average_rating": 7.766
+    },
+    {
+      "title": "The Last House",
+      "type": "movie",
+      "average_rating": 6.721
     }
   ]
 }
